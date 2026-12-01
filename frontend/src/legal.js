@@ -1,0 +1,39 @@
+// Draft privacy notice and terms for the project demo (not legal advice). Facts match what the code really does.
+export const LEGAL = {
+  privacy: {
+    bn: { title: "গোপনীয়তা নীতি", sections: [
+      ["আমরা কী রাখি", "অ্যাকাউন্ট খুললে আপনার নাম, ইমেইল, উপজেলা ও পাসওয়ার্ডের এক-মুখী হ্যাশ (আসল পাসওয়ার্ড নয়) রাখা হয়। ফল সংরক্ষণ করলে শুধু রোগের নাম, তারিখ ও উপজেলা রাখা হয়।"],
+      ["আমরা কী রাখি না", "পাতার ছবি পরীক্ষার পর সংরক্ষণ করা হয় না। অ্যাকাউন্ট ছাড়াই ছবি পরীক্ষা করা যায়। ছবি কখনো কর্মকর্তা বা উপজেলা অফিসকে পাঠানো হয় না।"],
+      ["এলাকার তথ্যে অংশ নেওয়া", "এটি পুরোপুরি ঐচ্ছিক। রাজি হলে আপনার ফলের রোগের নাম ও উপজেলা নামহীনভাবে গোনা হয়। উপজেলা অফিস শুধু মোট সংখ্যা দেখে, তাও কমপক্ষে ৫টি রিপোর্ট হলে। যেকোনো সময় শেয়ার বন্ধ বা প্রত্যাহার করা যায়।"],
+      ["বিশেষজ্ঞের বুকিং", "বুকিংয়ের সময় আপনি ঠিক করেন কর্মকর্তা আপনার নাম ও ইমেইল দেখবেন কিনা। না দিলে তিনি শুধু 'কৃষক #নম্বর' দেখেন।"],
+      ["মুছে ফেলা", "অ্যাকাউন্ট পাতা থেকে নিজের অ্যাকাউন্ট ও সংরক্ষিত ফল মুছে ফেলতে পারেন।"],
+      ["পেমেন্ট", "এই ডেমোতে পেমেন্ট নকল (সিমুলেটেড)। কোনো কার্ড বা ফোন নম্বর নেওয়া হয় না।"],
+    ] },
+    en: { title: "Privacy notice", sections: [
+      ["What we keep", "If you create an account we keep your name, email, upazila and a one-way hash of your password (not the password itself). If you save a result we keep only the disease, date and upazila."],
+      ["What we do not keep", "Leaf photos are not stored after the result is shown. You can check a leaf without an account. Photos are never sent to officers or to the upazila office."],
+      ["Joining the area overview", "Entirely optional. If you agree, the disease and upazila of your result are counted anonymously. The upazila office sees only totals, and only when at least 5 reports exist. You can stop or withdraw at any time."],
+      ["Expert bookings", "When you book, you decide whether the officer sees your name and email. If not, they see only 'Farmer #number'."],
+      ["Deleting", "On the Account page you can delete your account and saved results."],
+      ["Payments", "In this demo payments are simulated. No card or phone numbers are collected."],
+    ] },
+  },
+  terms: {
+    bn: { title: "ব্যবহারের শর্ত", sections: [
+      ["শুধু সহায়তা", "ধান চেক ছবি দেখে সম্ভাব্য রোগ অনুমান করে। এটি চূড়ান্ত রোগ নির্ণয় নয় এবং কৃষি বিশেষজ্ঞের বিকল্প নয়। ফল নিয়ে সন্দেহ থাকলে কৃষি কর্মকর্তার সঙ্গে কথা বলুন।"],
+      ["কীটনাশক", "এই অ্যাপ কোনো কীটনাশক বা ছত্রাকনাশকের নাম, মাত্রা বা স্প্রের পরামর্শ দেয় না। এ বিষয়ে স্থানীয় কৃষি কর্মকর্তার পরামর্শ নিন।"],
+      ["সীমাবদ্ধতা", "মডেলটি সাতটি অবস্থা চেনে এবং সব ধরনের মাঠের ছবিতে এখনো পরীক্ষা করা হয়নি। চেনা রোগের বাইরের রোগ বা পোকার ক্ষতিতে ভুল ফল আসতে পারে।"],
+      ["পরামর্শের উৎস", "রোগের পরামর্শ ও প্রশ্নের উত্তর যাচাই-করা উৎস থেকে নেওয়া হয় এবং প্রতিটির উৎস দেখানো হয়। বর্তমানে এগুলো খসড়া, বিশেষজ্ঞের পর্যালোচনা বাকি।"],
+      ["বুকিং ও পেমেন্ট", "ডেমোতে বুকিংয়ের পেমেন্ট নকল। সময় ধরে রাখার মেয়াদ শেষ হলে বুকিং বাতিল হয়। শুরুর ২ ঘণ্টার কম সময় থাকলে নিশ্চিত বুকিং বাতিল করা যায় না।"],
+      ["অবস্থা", "এটি বিশ্ববিদ্যালয়ের প্রকল্প ডেমোর খসড়া শর্ত। বাস্তবে চালুর আগে পর্যালোচনা দরকার।"],
+    ] },
+    en: { title: "Terms of use", sections: [
+      ["Decision support only", "DhanCheck guesses a likely disease from a photo. It is not a final diagnosis and not a replacement for an agriculture expert. If in doubt, talk to an agriculture officer."],
+      ["Pesticides", "This app never gives pesticide or fungicide names, doses or spraying advice. Ask your local agriculture officer."],
+      ["Limits", "The model knows seven conditions and has not yet been tested on all kinds of field photos. A disease or insect damage outside those may give a wrong result."],
+      ["Source of advice", "Disease advice and answers come from reviewed sources and each shows its source. They are currently drafts and expert review is pending."],
+      ["Bookings and payment", "Payments are simulated in the demo. A held time is released if not paid in time. A confirmed booking cannot be cancelled within 2 hours of its start."],
+      ["Status", "These are draft terms for a university project demo. They must be reviewed before real use."],
+    ] },
+  },
+};

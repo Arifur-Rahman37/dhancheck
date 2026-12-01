@@ -1,0 +1,28 @@
+export const bn = {
+  expTitle: "কৃষি কর্মকর্তা ও বিশেষজ্ঞ", expSub: "অনুমোদিত কর্মকর্তার সঙ্গে সময় নিন। অর্থ পরিশোধ এখন নকল (সিমুলেটেড)।", expDiseaseFilter: "রোগ", expLangFilter: "ভাষা", expUpazilaFilter: "উপজেলা",
+  expBest: "সেরা মিল", expAll: "সব কর্মকর্তা", expMatchScore: "মিল {n}/১০০", expNone: "এই ফিল্টারে কোনো কর্মকর্তা নেই।", expYears: "{n} বছরের অভিজ্ঞতা", expFee: "ফি", expNext: "পরের খালি সময়",
+  expFree: "{n}টি খালি সময়", expSeeTimes: "সময় দেখুন", expNoSlots: "এখন কোনো খালি সময় নেই।", expPickTime: "একটি সময় বেছে নিন", expSpecialties: "অভিজ্ঞতা",
+  reason_disease_experience: "এই রোগে অভিজ্ঞ", reason_language_match: "আপনার ভাষায় কথা বলেন", reason_same_upazila: "একই উপজেলা", reason_soon_free: "শিগগির সময় খালি", reason_experience_years: "বহু বছরের অভিজ্ঞতা",
+  bookTitle: "বুকিংয়ের তথ্য", bookNote: "আপনার সমস্যা সম্পর্কে ছোট নোট", bookDisease: "রোগ (ঐচ্ছিক)", bookShare: "কর্মকর্তাকে আমার নাম ও ইমেইল দেখান", bookShareHint: "বন্ধ থাকলে কর্মকর্তা শুধু 'কৃষক #নম্বর' দেখবেন। ছবি কখনো যায় না।", bookGo: "সময় ধরে রাখুন", bookLogin: "বুকিং করতে লগইন করুন।",
+  bookHold: "{m} মিনিটের জন্য সময়টি আপনার জন্য ধরে রাখা হয়েছে। এর মধ্যে অর্থ পরিশোধ করুন।", payTitle: "অর্থ পরিশোধ", paySim: "নকল (সিমুলেটেড) পেমেন্ট: কোনো টাকা কাটা হবে না, কার্ড বা ফোন নম্বর নেওয়া হয় না।",
+  payLeft: "বাকি সময়", payAmount: "মোট", payFee: "প্ল্যাটফর্ম কমিশন", payOfficer: "কর্মকর্তার অংশ", payMethod: "পদ্ধতি", payOk: "পরিশোধ সফল (নকল)", payFail: "পরিশোধ ব্যর্থ (নকল)", payDone: "বুকিং নিশ্চিত হয়েছে।", payExpired: "সময় শেষ, বুকিং বাতিল হয়েছে।",
+  m_bkash: "বিকাশ", m_nagad: "নগদ", m_card: "কার্ড", payFailed: "পরিশোধ হয়নি। আবার চেষ্টা করুন।", retryPay: "আবার চেষ্টা",
+  bkTitle: "আমার বুকিং", bkNone: "এখনো কোনো বুকিং নেই।", bkCancel: "বাতিল করুন", bkPayNow: "এখন পরিশোধ করুন", bkConfirmCancel: "বুকিং বাতিল করবেন?",
+  s_pending_payment: "পরিশোধ বাকি", s_confirmed: "নিশ্চিত", s_cancelled: "বাতিল", s_expired: "সময় শেষ", s_payment_failed: "পরিশোধ ব্যর্থ", p_refunded: "ফেরত (নকল)",
+  savedTitle: "সংরক্ষিত ফল", savedNone: "কোনো ফল সংরক্ষিত নেই।", savedShared: "এলাকার তথ্যে শেয়ার করা", savedNotShared: "শেয়ার করা নেই", savedShare: "শেয়ার করুন", savedUnshare: "শেয়ার বন্ধ করুন", savedWithdraw: "সব শেয়ার প্রত্যাহার করুন", savedWithdrawn: "{n}টি শেয়ার প্রত্যাহার হয়েছে।", savedNote: "শুধু রোগ, তারিখ ও উপজেলা সংরক্ষিত থাকে।",
+  withOfficer: "কর্মকর্তা:", at: "সময়:",
+};
+export const en = {
+  expTitle: "Agriculture officers and experts", expSub: "Book a time with an approved officer. Payment is simulated for now.", expDiseaseFilter: "Disease", expLangFilter: "Language", expUpazilaFilter: "Upazila",
+  expBest: "Best match", expAll: "All officers", expMatchScore: "Match {n}/100", expNone: "No officer matches this filter.", expYears: "{n} years of experience", expFee: "Fee", expNext: "Next free time",
+  expFree: "{n} free times", expSeeTimes: "See times", expNoSlots: "No free times right now.", expPickTime: "Pick a time", expSpecialties: "Experience with",
+  reason_disease_experience: "Experienced with this disease", reason_language_match: "Speaks your language", reason_same_upazila: "Same upazila", reason_soon_free: "Free soon", reason_experience_years: "Many years of experience",
+  bookTitle: "Booking details", bookNote: "A short note about your problem", bookDisease: "Disease (optional)", bookShare: "Show my name and email to the officer", bookShareHint: "If off, the officer only sees 'Farmer #number'. Photos are never sent.", bookGo: "Hold this time", bookLogin: "Sign in to book.",
+  bookHold: "This time is held for you for {m} minutes. Please pay within that time.", payTitle: "Payment", paySim: "SIMULATED payment: no money is taken, and no card or phone number is collected.",
+  payLeft: "Time left", payAmount: "Total", payFee: "Platform commission", payOfficer: "Officer's share", payMethod: "Method", payOk: "Pay successfully (simulated)", payFail: "Fail the payment (simulated)", payDone: "Booking confirmed.", payExpired: "Time is up, the booking was cancelled.",
+  m_bkash: "bKash", m_nagad: "Nagad", m_card: "Card", payFailed: "Payment did not go through. Please try again.", retryPay: "Try again",
+  bkTitle: "My bookings", bkNone: "No bookings yet.", bkCancel: "Cancel", bkPayNow: "Pay now", bkConfirmCancel: "Cancel this booking?",
+  s_pending_payment: "Payment pending", s_confirmed: "Confirmed", s_cancelled: "Cancelled", s_expired: "Expired", s_payment_failed: "Payment failed", p_refunded: "Refunded (simulated)",
+  savedTitle: "Saved results", savedNone: "No saved results.", savedShared: "Shared to the area overview", savedNotShared: "Not shared", savedShare: "Share", savedUnshare: "Stop sharing", savedWithdraw: "Withdraw all shares", savedWithdrawn: "{n} shares withdrawn.", savedNote: "Only the disease, date and upazila are stored.",
+  withOfficer: "Officer:", at: "Time:",
+};

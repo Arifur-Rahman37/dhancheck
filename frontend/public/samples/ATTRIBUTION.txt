@@ -1,0 +1,11 @@
+Sample photos: one random photo per class from the TEST split (never used for training), not hand-picked.
+
+1) Blast (white-paper photos), Narrow_Brown_Spot, Normal_Leaf, Sheath_Blight, Tungro:
+   Islam, M. N., Habib, M. N. H., Hasan, S., and Mojumdar, M. U. (2026). RiceLeafBD: A Field-Collected Rice Leaf
+   Disease Dataset from Bangladesh. Mendeley Data, V1. https://doi.org/10.17632/sjkptpgv79.1
+   License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/   (photos used unchanged)
+
+2) Brown_Spot, Bacterial_Leaf_Blight (and some Blast photos): GitHub repository "aldrin233/RiceDiseases-DataSet"
+   (thesis dataset of field close-ups: bacterial leaf blight, blast, brown spot). The repository states no licence,
+   so these photos are used only for this university project and are credited to the repository's authors.
+   Ask the authors before any publication or commercial use.

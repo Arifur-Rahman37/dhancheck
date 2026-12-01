@@ -1,0 +1,26 @@
+export const bn = {
+  loginTitle: "লগইন", email: "ইমেইল", password: "পাসওয়ার্ড", signIn: "লগইন করুন", forgotLink: "পাসওয়ার্ড ভুলে গেছেন?",
+  noAccount: "অ্যাকাউন্ট নেই?", haveAccount: "আগেই অ্যাকাউন্ট আছে?", regTitle: "নতুন অ্যাকাউন্ট", regSub: "ফল সংরক্ষণ, বিশেষজ্ঞের সময় নেওয়া ও এলাকার তথ্যে অংশ নিতে অ্যাকাউন্ট লাগে। ছবি পরীক্ষা অ্যাকাউন্ট ছাড়াই করা যায়।",
+  fullName: "আপনার নাম", upazilaLabel: "আপনার উপজেলা", prefLang: "পছন্দের ভাষা", createAccount: "অ্যাকাউন্ট খুলুন",
+  agreeTerms: "আমি গোপনীয়তা নীতি ও ব্যবহারের শর্ত পড়েছি এবং মেনে নিচ্ছি।", mustAgree: "চালিয়ে যেতে সম্মতি দিন।",
+  forgotTitle: "পাসওয়ার্ড রিসেট", forgotBody: "আপনার ইমেইল দিন। রিসেট লিংক পাঠানো হবে।", sendLink: "রিসেট লিংক পাঠান",
+  forgotSent: "এই ইমেইলে অ্যাকাউন্ট থাকলে রিসেট লিংক পাঠানো হয়েছে।", demoResetLink: "ডেমো মোড: রিসেট লিংকে যান",
+  resetTitle: "নতুন পাসওয়ার্ড দিন", newPassword: "নতুন পাসওয়ার্ড", resetCode: "রিসেট কোড", resetDo: "পাসওয়ার্ড বদলান", resetDone: "পাসওয়ার্ড বদলেছে। এখন লগইন করুন।",
+  accountTitle: "আমার অ্যাকাউন্ট", saveProfile: "পরিবর্তন সংরক্ষণ", profileSaved: "সংরক্ষিত হয়েছে।",
+  shareDefault: "ফল সংরক্ষণের সময় ডিফল্টভাবে উপজেলা কৃষি অফিসের সঙ্গে নামহীন শেয়ার করুন", shareDefaultHint: "শুধু রোগের নাম, তারিখ ও উপজেলা যায়। আপনার নাম বা ছবি নয়। যেকোনো সময় বন্ধ করা যায়।",
+  dangerTitle: "অ্যাকাউন্ট মুছে ফেলা", dangerBody: "অ্যাকাউন্ট মুছলে আপনার সংরক্ষিত ফল মুছে যাবে। এটি ফেরানো যায় না।", deleteDo: "অ্যাকাউন্ট মুছে ফেলুন", deleteConfirmPw: "নিশ্চিত করতে পাসওয়ার্ড দিন",
+  roleLabel: "ভূমিকা", signedOut: "লগআউট হয়েছে।",
+};
+export const en = {
+  loginTitle: "Sign in", email: "Email", password: "Password", signIn: "Sign in", forgotLink: "Forgot your password?",
+  noAccount: "No account yet?", haveAccount: "Already have an account?", regTitle: "Create an account", regSub: "An account is needed to save results, book an expert and take part in the area overview. Checking a leaf works without an account.",
+  fullName: "Your name", upazilaLabel: "Your upazila", prefLang: "Preferred language", createAccount: "Create account",
+  agreeTerms: "I have read and accept the Privacy notice and the Terms of use.", mustAgree: "Please accept to continue.",
+  forgotTitle: "Reset password", forgotBody: "Enter your email. A reset link will be sent.", sendLink: "Send reset link",
+  forgotSent: "If an account exists for this email, a reset link has been sent.", demoResetLink: "Demo mode: open the reset link",
+  resetTitle: "Choose a new password", newPassword: "New password", resetCode: "Reset code", resetDo: "Change password", resetDone: "Password changed. Please sign in.",
+  accountTitle: "My account", saveProfile: "Save changes", profileSaved: "Saved.",
+  shareDefault: "Share saved results with the upazila agriculture office anonymously by default", shareDefaultHint: "Only disease, date and upazila are sent. Never your name or photo. You can stop at any time.",
+  dangerTitle: "Delete account", dangerBody: "Deleting the account removes your saved results. This cannot be undone.", deleteDo: "Delete my account", deleteConfirmPw: "Enter your password to confirm",
+  roleLabel: "Role", signedOut: "Signed out.",
+};

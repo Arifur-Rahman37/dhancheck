@@ -1,0 +1,259 @@
+{
+  "ckpt": "results/runs/eb0_7class_v5/best.pt",
+  "split": "test",
+  "n": 127,
+  "temperature": 1.0730823470459687,
+  "threshold": 0.8029999999999999,
+  "clean": {
+    "accuracy": 0.6771653543307087,
+    "macro_f1": 0.38455244304167185,
+    "per_class": {
+      "Bacterial_Leaf_Blight": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Blast": {
+        "precision": 0.6,
+        "recall": 0.7105263157894737,
+        "f1": 0.6506024096385542,
+        "support": 38
+      },
+      "Brown_Spot": {
+        "precision": 0.6428571428571429,
+        "recall": 0.45,
+        "f1": 0.5294117647058824,
+        "support": 20
+      },
+      "Narrow_Brown_Spot": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Normal_Leaf": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Sheath_Blight": {
+        "precision": 0.8378378378378378,
+        "recall": 0.7560975609756098,
+        "f1": 0.7948717948717948,
+        "support": 41
+      },
+      "Tungro": {
+        "precision": 0.76,
+        "recall": 0.6785714285714286,
+        "f1": 0.7169811320754716,
+        "support": 28
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        27,
+        3,
+        1,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        5,
+        9,
+        1,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        1,
+        0,
+        31,
+        1
+      ],
+      [
+        0,
+        5,
+        2,
+        0,
+        0,
+        2,
+        19
+      ]
+    ],
+    "coverage_at_threshold": 0.33070866141732286,
+    "accuracy_on_answered": 0.8571428571428571,
+    "wrong_and_answered": 6,
+    "by_source": {
+      "dhan-field": {
+        "n": 41,
+        "accuracy": 0.6341463414634146
+      },
+      "dhan-white": {
+        "n": 86,
+        "accuracy": 0.6976744186046512
+      }
+    }
+  },
+  "shift": {
+    "accuracy": 0.5196850393700787,
+    "macro_f1": 0.3322649572649573,
+    "per_class": {
+      "Bacterial_Leaf_Blight": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Blast": {
+        "precision": 0.5555555555555556,
+        "recall": 0.39473684210526316,
+        "f1": 0.46153846153846156,
+        "support": 38
+      },
+      "Brown_Spot": {
+        "precision": 0.47368421052631576,
+        "recall": 0.45,
+        "f1": 0.46153846153846156,
+        "support": 20
+      },
+      "Narrow_Brown_Spot": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Normal_Leaf": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "Sheath_Blight": {
+        "precision": 0.8064516129032258,
+        "recall": 0.6097560975609756,
+        "f1": 0.6944444444444444,
+        "support": 41
+      },
+      "Tungro": {
+        "precision": 0.85,
+        "recall": 0.6071428571428571,
+        "f1": 0.7083333333333334,
+        "support": 28
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        15,
+        6,
+        11,
+        0,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        9,
+        1,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        5,
+        0,
+        25,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2,
+        3,
+        2,
+        17
+      ]
+    ],
+    "coverage_at_threshold": 0.2992125984251969,
+    "accuracy_on_answered": 0.7631578947368421,
+    "wrong_and_answered": 9,
+    "by_source": {
+      "dhan-field": {
+        "n": 41,
+        "accuracy": 0.5121951219512195
+      },
+      "dhan-white": {
+        "n": 86,
+        "accuracy": 0.5232558139534884
+      }
+    }
+  }
+}

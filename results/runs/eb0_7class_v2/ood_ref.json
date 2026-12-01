@@ -1,0 +1,42 @@
+{
+ "threshold": 0.517496532201767,
+ "percentile": 99.0,
+ "n_reference": 1898,
+ "val_rejected": 0.0102880658436214,
+ "test_clean_rejected": 0.0,
+ "test_realworld_style_rejected": 0.00205761316872428,
+ "nonrice_n": 23,
+ "nonrice_rejected": 0.6086956521739131,
+ "nonrice_accepted_names": [
+  "ski_astronaut",
+  "ski_coffee",
+  "ski_chelsea",
+  "ski_rocket",
+  "ski_camera",
+  "ski_text",
+  "ski_moon",
+  "ski_cat",
+  "ski_brick"
+ ],
+ "web_n": 13,
+ "web_rejected": 0.0,
+ "web_rejected_names": [],
+ "web_distances": {
+  "01_blast_hand.jpg": 0.312,
+  "02_tip_streak_a.jpg": 0.303,
+  "03_tip_streak_b.jpg": 0.24,
+  "04_cochliobolus_wide.jpg": 0.483,
+  "05_small_oval_spots.jpg": 0.183,
+  "06_minden_dark_spots.jpg": 0.411,
+  "07_two_spots_a.jpg": 0.171,
+  "08_farmers_window_lesion.jpg": 0.227,
+  "09_two_spots_b.jpg": 0.171,
+  "10_streak_leaf.jpg": 0.137,
+  "11_blast_single_eye.webp": 0.194,
+  "12_cochliobolus_small.jpg": 0.386,
+  "13_streak_leaf_b.jpg": 0.137
+ },
+ "threshold_from_validation": 0.41749653220176697,
+ "margin": 0.1,
+ "note": "threshold = validation 99th percentile + 0.10 margin; nonrice_rejected/accepted lists above are for the colour+feature guard before the margin and are recomputed in results/guard_check.json"
+}

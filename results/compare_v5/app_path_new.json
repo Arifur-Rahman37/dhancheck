@@ -1,0 +1,72 @@
+{
+  "v5": {
+    "n": 127,
+    "threshold": 0.8029999999999999,
+    "temperature": 1.0730823470459687,
+    "accuracy_all": 0.7165354330708661,
+    "answered": 0.2283464566929134,
+    "accuracy_when_answered": 0.9655172413793104,
+    "wrong_and_answered": 1,
+    "correct_and_answered": 28,
+    "by_background": {
+      "field": {
+        "n": 41,
+        "accuracy_all": 0.6585365853658537,
+        "answered": 0.17073170731707318,
+        "correct_and_answered": 6,
+        "wrong_and_answered": 1
+      },
+      "white": {
+        "n": 86,
+        "accuracy_all": 0.7441860465116279,
+        "answered": 0.2558139534883721,
+        "correct_and_answered": 22,
+        "wrong_and_answered": 0
+      }
+    },
+    "by_class": {
+      "Blast": {
+        "n": 38,
+        "accuracy_all": 0.631578947368421,
+        "answered": 0.02631578947368421
+      },
+      "Brown_Spot": {
+        "n": 20,
+        "accuracy_all": 0.55,
+        "answered": 0.15
+      },
+      "Sheath_Blight": {
+        "n": 41,
+        "accuracy_all": 0.8780487804878049,
+        "answered": 0.24390243902439024
+      },
+      "Tungro": {
+        "n": 28,
+        "accuracy_all": 0.7142857142857143,
+        "answered": 0.5357142857142857
+      }
+    },
+    "most_common_confusions": [
+      [
+        "Blast->Brown_Spot",
+        5
+      ],
+      [
+        "Tungro->Blast",
+        5
+      ],
+      [
+        "Blast->Narrow_Brown_Spot",
+        3
+      ],
+      [
+        "Blast->Tungro",
+        3
+      ],
+      [
+        "Brown_Spot->Tungro",
+        3
+      ]
+    ]
+  }
+}

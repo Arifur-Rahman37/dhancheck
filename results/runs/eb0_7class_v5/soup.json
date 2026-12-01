@@ -1,0 +1,22 @@
+{
+  "a": "models/efficientnet_b0.pt",
+  "b": "results/runs/eb0_7class_v4/best.pt",
+  "alpha": 0.7,
+  "validation_scores": {
+    "0.3": {
+      "val_old_acc": 0.9423868312757202,
+      "val_new_acc": 0.296875,
+      "mean": 0.6196309156378601
+    },
+    "0.5": {
+      "val_old_acc": 0.9444444444444444,
+      "val_new_acc": 0.546875,
+      "mean": 0.7456597222222222
+    },
+    "0.7": {
+      "val_old_acc": 0.9465020576131687,
+      "val_new_acc": 0.6953125,
+      "mean": 0.8209072788065843
+    }
+  }
+}

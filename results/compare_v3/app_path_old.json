@@ -1,0 +1,158 @@
+{
+  "old": {
+    "n": 486,
+    "threshold": 0.704,
+    "temperature": 0.8699708753553697,
+    "accuracy_all": 0.9629629629629629,
+    "answered": 0.9465020576131687,
+    "accuracy_when_answered": 0.9760869565217392,
+    "wrong_and_answered": 11,
+    "correct_and_answered": 449,
+    "by_background": {
+      "white_or_old": {
+        "n": 486,
+        "accuracy_all": 0.9629629629629629,
+        "answered": 0.9465020576131687,
+        "correct_and_answered": 449,
+        "wrong_and_answered": 11
+      }
+    },
+    "by_class": {
+      "Bacterial_Leaf_Blight": {
+        "n": 11,
+        "accuracy_all": 1.0,
+        "answered": 1.0
+      },
+      "Blast": {
+        "n": 115,
+        "accuracy_all": 0.9478260869565217,
+        "answered": 0.9652173913043478
+      },
+      "Brown_Spot": {
+        "n": 15,
+        "accuracy_all": 1.0,
+        "answered": 1.0
+      },
+      "Narrow_Brown_Spot": {
+        "n": 67,
+        "accuracy_all": 0.9552238805970149,
+        "answered": 0.9253731343283582
+      },
+      "Normal_Leaf": {
+        "n": 119,
+        "accuracy_all": 0.9243697478991597,
+        "answered": 0.865546218487395
+      },
+      "Sheath_Blight": {
+        "n": 89,
+        "accuracy_all": 1.0,
+        "answered": 0.9887640449438202
+      },
+      "Tungro": {
+        "n": 70,
+        "accuracy_all": 1.0,
+        "answered": 1.0
+      }
+    },
+    "most_common_confusions": [
+      [
+        "Normal_Leaf->Narrow_Brown_Spot",
+        7
+      ],
+      [
+        "Blast->Narrow_Brown_Spot",
+        3
+      ],
+      [
+        "Blast->Bacterial_Leaf_Blight",
+        2
+      ],
+      [
+        "Narrow_Brown_Spot->Normal_Leaf",
+        2
+      ],
+      [
+        "Normal_Leaf->Blast",
+        2
+      ]
+    ]
+  },
+  "new": {
+    "n": 486,
+    "threshold": 0.8069999999999999,
+    "temperature": 1.0903642354766303,
+    "accuracy_all": 0.9547325102880658,
+    "answered": 0.8559670781893004,
+    "accuracy_when_answered": 0.9927884615384616,
+    "wrong_and_answered": 3,
+    "correct_and_answered": 413,
+    "by_background": {
+      "white_or_old": {
+        "n": 486,
+        "accuracy_all": 0.9547325102880658,
+        "answered": 0.8559670781893004,
+        "correct_and_answered": 413,
+        "wrong_and_answered": 3
+      }
+    },
+    "by_class": {
+      "Bacterial_Leaf_Blight": {
+        "n": 11,
+        "accuracy_all": 1.0,
+        "answered": 1.0
+      },
+      "Blast": {
+        "n": 115,
+        "accuracy_all": 0.9478260869565217,
+        "answered": 0.9130434782608695
+      },
+      "Brown_Spot": {
+        "n": 15,
+        "accuracy_all": 0.9333333333333333,
+        "answered": 0.8666666666666667
+      },
+      "Narrow_Brown_Spot": {
+        "n": 67,
+        "accuracy_all": 0.9402985074626866,
+        "answered": 0.7910447761194029
+      },
+      "Normal_Leaf": {
+        "n": 119,
+        "accuracy_all": 0.907563025210084,
+        "answered": 0.7647058823529411
+      },
+      "Sheath_Blight": {
+        "n": 89,
+        "accuracy_all": 1.0,
+        "answered": 0.8314606741573034
+      },
+      "Tungro": {
+        "n": 70,
+        "accuracy_all": 1.0,
+        "answered": 0.9857142857142858
+      }
+    },
+    "most_common_confusions": [
+      [
+        "Normal_Leaf->Narrow_Brown_Spot",
+        10
+      ],
+      [
+        "Blast->Sheath_Blight",
+        2
+      ],
+      [
+        "Blast->Narrow_Brown_Spot",
+        2
+      ],
+      [
+        "Narrow_Brown_Spot->Blast",
+        2
+      ],
+      [
+        "Narrow_Brown_Spot->Normal_Leaf",
+        2
+      ]
+    ]
+  }
+}

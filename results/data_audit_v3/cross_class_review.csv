@@ -1,0 +1,10 @@
+a,b,distance,class_a,class_b,cross_class
+Blast/rlbd__IMG_20241103_121304_1.jpg,Narrow_Brown_Spot/rlbd__IMG_20241031_134909.jpg,8,Blast,Narrow_Brown_Spot,True
+Blast/rlbd__IMG_20241103_121354_1.jpg,Narrow_Brown_Spot/rlbd__IMG_20241031_134909.jpg,10,Blast,Narrow_Brown_Spot,True
+Narrow_Brown_Spot/rlbd__IMG_20241031_130655.jpg,Normal_Leaf/rlbd__IMG20241103125531.jpg,10,Narrow_Brown_Spot,Normal_Leaf,True
+Narrow_Brown_Spot/rlbd__IMG_20241031_140745.jpg,Normal_Leaf/rlbd__IMG_20241031_140742.jpg,10,Narrow_Brown_Spot,Normal_Leaf,True
+Blast/rlbd__IMG_20241103_121354.jpg,Narrow_Brown_Spot/rlbd__IMG_20241031_134909.jpg,11,Blast,Narrow_Brown_Spot,True
+Blast/rlbd__IMG_20241103_120606_1.jpg,Normal_Leaf/rlbd__IMG20241103125530_01.jpg,11,Blast,Normal_Leaf,True
+Narrow_Brown_Spot/rlbd__IMG_20241031_134909.jpg,Sheath_Blight/rlbd__IMG_20241031_125520.jpg,12,Narrow_Brown_Spot,Sheath_Blight,True
+Blast/rlbd__IMG20241103121255.jpg,Narrow_Brown_Spot/rlbd__IMG_20241031_133614_1.jpg,12,Blast,Narrow_Brown_Spot,True
+Narrow_Brown_Spot/rlbd__IMG_20241031_140744.jpg,Normal_Leaf/rlbd__IMG_20241031_140742.jpg,12,Narrow_Brown_Spot,Normal_Leaf,True

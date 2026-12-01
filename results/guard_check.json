@@ -1,0 +1,225 @@
+{
+ "web": {
+  "01_blast_hand.jpg": {
+   "status": "ok",
+   "label": "Blast",
+   "closest": "Blast",
+   "conf": 0.8585,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "02_tip_streak_a.jpg": {
+   "status": "not_sure",
+   "label": null,
+   "closest": "Bacterial_Leaf_Blight",
+   "conf": 0.5485,
+   "leaf_check": null,
+   "heatmap": false
+  },
+  "03_tip_streak_b.jpg": {
+   "status": "ok",
+   "label": "Bacterial_Leaf_Blight",
+   "closest": "Bacterial_Leaf_Blight",
+   "conf": 0.8266,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "04_cochliobolus_wide.jpg": {
+   "status": "not_sure",
+   "label": null,
+   "closest": "Narrow_Brown_Spot",
+   "conf": 0.3996,
+   "leaf_check": null,
+   "heatmap": false
+  },
+  "05_small_oval_spots.jpg": {
+   "status": "ok",
+   "label": "Brown_Spot",
+   "closest": "Brown_Spot",
+   "conf": 0.9818,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "06_minden_dark_spots.jpg": {
+   "status": "not_sure",
+   "label": null,
+   "closest": "Bacterial_Leaf_Blight",
+   "conf": 0.5312,
+   "leaf_check": null,
+   "heatmap": false
+  },
+  "07_two_spots_a.jpg": {
+   "status": "ok",
+   "label": "Brown_Spot",
+   "closest": "Brown_Spot",
+   "conf": 0.9944,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "08_farmers_window_lesion.jpg": {
+   "status": "ok",
+   "label": "Bacterial_Leaf_Blight",
+   "closest": "Bacterial_Leaf_Blight",
+   "conf": 0.7309,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "09_two_spots_b.jpg": {
+   "status": "ok",
+   "label": "Brown_Spot",
+   "closest": "Brown_Spot",
+   "conf": 0.9944,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "10_streak_leaf.jpg": {
+   "status": "ok",
+   "label": "Bacterial_Leaf_Blight",
+   "closest": "Bacterial_Leaf_Blight",
+   "conf": 0.9875,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "11_blast_single_eye.webp": {
+   "status": "ok",
+   "label": "Brown_Spot",
+   "closest": "Brown_Spot",
+   "conf": 0.8052,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "12_cochliobolus_small.jpg": {
+   "status": "ok",
+   "label": "Narrow_Brown_Spot",
+   "closest": "Narrow_Brown_Spot",
+   "conf": 0.8538,
+   "leaf_check": null,
+   "heatmap": true
+  },
+  "13_streak_leaf_b.jpg": {
+   "status": "ok",
+   "label": "Bacterial_Leaf_Blight",
+   "closest": "Bacterial_Leaf_Blight",
+   "conf": 0.9875,
+   "leaf_check": null,
+   "heatmap": true
+  }
+ },
+ "nonrice": {
+  "sk_china.jpg": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "sk_flower.jpg": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_astronaut": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_coffee": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_chelsea": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_rocket": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_camera": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_coins": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_page": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_text": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_moon": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_cat": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_immunohistochemistry": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_retina": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_brick": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_grass": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_gravel": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "ski_colorwheel": {
+   "status": "bad_photo",
+   "conf": null,
+   "label": null
+  },
+  "ski_hubble_deep_field": {
+   "status": "bad_photo",
+   "conf": null,
+   "label": null
+  },
+  "noise": {
+   "status": "not_rice_leaf",
+   "conf": null,
+   "label": null
+  },
+  "green_plain": {
+   "status": "bad_photo",
+   "conf": null,
+   "label": null
+  },
+  "brown_plain": {
+   "status": "bad_photo",
+   "conf": null,
+   "label": null
+  },
+  "white": {
+   "status": "bad_photo",
+   "conf": null,
+   "label": null
+  }
+ }
+}

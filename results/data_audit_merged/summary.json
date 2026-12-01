@@ -1,0 +1,24 @@
+{
+  "images_found": 3426,
+  "corrupt_files": 0,
+  "exact_duplicate_files": 43,
+  "near_duplicate_pairs": 1173,
+  "near_duplicate_threshold_bits_of_256": 20,
+  "groups_with_more_than_one_image": 481,
+  "images_in_such_groups": 1186,
+  "cross_class_pairs_to_review": 9,
+  "review_threshold_bits": 12,
+  "excluded_images": {
+    "exact_duplicate_copy": 24,
+    "manual_review": 3
+  },
+  "class_counts": {
+    "Normal_Leaf": 834,
+    "Blast": 800,
+    "Sheath_Blight": 626,
+    "Tungro": 494,
+    "Narrow_Brown_Spot": 476,
+    "Brown_Spot": 100,
+    "Bacterial_Leaf_Blight": 96
+  }
+}

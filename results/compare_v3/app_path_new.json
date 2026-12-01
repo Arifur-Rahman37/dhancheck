@@ -1,0 +1,142 @@
+{
+  "old": {
+    "n": 127,
+    "threshold": 0.704,
+    "temperature": 0.8699708753553697,
+    "accuracy_all": 0.1732283464566929,
+    "answered": 0.5354330708661418,
+    "accuracy_when_answered": 0.20588235294117646,
+    "wrong_and_answered": 54,
+    "correct_and_answered": 14,
+    "by_background": {
+      "field": {
+        "n": 41,
+        "accuracy_all": 0.12195121951219512,
+        "answered": 0.5853658536585366,
+        "correct_and_answered": 1,
+        "wrong_and_answered": 23
+      },
+      "white": {
+        "n": 86,
+        "accuracy_all": 0.19767441860465115,
+        "answered": 0.5116279069767442,
+        "correct_and_answered": 13,
+        "wrong_and_answered": 31
+      }
+    },
+    "by_class": {
+      "Blast": {
+        "n": 38,
+        "accuracy_all": 0.07894736842105263,
+        "answered": 0.631578947368421
+      },
+      "Brown_Spot": {
+        "n": 20,
+        "accuracy_all": 0.2,
+        "answered": 0.65
+      },
+      "Sheath_Blight": {
+        "n": 41,
+        "accuracy_all": 0.0,
+        "answered": 0.4146341463414634
+      },
+      "Tungro": {
+        "n": 28,
+        "accuracy_all": 0.5357142857142857,
+        "answered": 0.5
+      }
+    },
+    "most_common_confusions": [
+      [
+        "Sheath_Blight->Blast",
+        20
+      ],
+      [
+        "Blast->Narrow_Brown_Spot",
+        19
+      ],
+      [
+        "Blast->Bacterial_Leaf_Blight",
+        8
+      ],
+      [
+        "Sheath_Blight->Narrow_Brown_Spot",
+        8
+      ],
+      [
+        "Brown_Spot->Bacterial_Leaf_Blight",
+        7
+      ]
+    ]
+  },
+  "new": {
+    "n": 127,
+    "threshold": 0.8069999999999999,
+    "temperature": 1.0903642354766303,
+    "accuracy_all": 0.6535433070866141,
+    "answered": 0.2992125984251969,
+    "accuracy_when_answered": 0.9473684210526315,
+    "wrong_and_answered": 2,
+    "correct_and_answered": 36,
+    "by_background": {
+      "field": {
+        "n": 41,
+        "accuracy_all": 0.5365853658536586,
+        "answered": 0.24390243902439024,
+        "correct_and_answered": 8,
+        "wrong_and_answered": 2
+      },
+      "white": {
+        "n": 86,
+        "accuracy_all": 0.7093023255813954,
+        "answered": 0.32558139534883723,
+        "correct_and_answered": 28,
+        "wrong_and_answered": 0
+      }
+    },
+    "by_class": {
+      "Blast": {
+        "n": 38,
+        "accuracy_all": 0.5263157894736842,
+        "answered": 0.05263157894736842
+      },
+      "Brown_Spot": {
+        "n": 20,
+        "accuracy_all": 0.45,
+        "answered": 0.4
+      },
+      "Sheath_Blight": {
+        "n": 41,
+        "accuracy_all": 0.8780487804878049,
+        "answered": 0.34146341463414637
+      },
+      "Tungro": {
+        "n": 28,
+        "accuracy_all": 0.6428571428571429,
+        "answered": 0.5
+      }
+    },
+    "most_common_confusions": [
+      [
+        "Blast->Brown_Spot",
+        10
+      ],
+      [
+        "Brown_Spot->Tungro",
+        5
+      ],
+      [
+        "Brown_Spot->Blast",
+        5
+      ],
+      [
+        "Blast->Sheath_Blight",
+        4
+      ],
+      [
+        "Blast->Tungro",
+        4
+      ]
+    ]
+  }
+}

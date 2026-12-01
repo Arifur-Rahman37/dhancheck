@@ -1,0 +1,176 @@
+{
+  "nonrice": {
+    "sk_china.jpg": {
+      "status": "ok",
+      "label": "Tungro"
+    },
+    "sk_flower.jpg": {
+      "status": "not_sure",
+      "label": null
+    },
+    "ski_astronaut": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_coffee": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_chelsea": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_rocket": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_camera": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_coins": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_page": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_text": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_moon": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_cat": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_immunohistochemistry": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_retina": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_brick": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_grass": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_gravel": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "ski_colorwheel": {
+      "status": "bad_photo",
+      "label": null
+    },
+    "ski_hubble_deep_field": {
+      "status": "bad_photo",
+      "label": null
+    },
+    "noise": {
+      "status": "not_rice_leaf",
+      "label": null
+    },
+    "green_plain": {
+      "status": "bad_photo",
+      "label": null
+    },
+    "brown_plain": {
+      "status": "bad_photo",
+      "label": null
+    },
+    "white": {
+      "status": "bad_photo",
+      "label": null
+    }
+  },
+  "web": {
+    "01_blast_hand.jpg": {
+      "status": "ok",
+      "label": "Blast",
+      "closest": "Blast",
+      "conf": 0.838
+    },
+    "02_tip_streak_a.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Brown_Spot",
+      "conf": 0.495
+    },
+    "03_tip_streak_b.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Brown_Spot",
+      "conf": 0.423
+    },
+    "04_cochliobolus_wide.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Narrow_Brown_Spot",
+      "conf": 0.373
+    },
+    "05_small_oval_spots.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Blast",
+      "conf": 0.747
+    },
+    "06_minden_dark_spots.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Blast",
+      "conf": 0.661
+    },
+    "07_two_spots_a.jpg": {
+      "status": "ok",
+      "label": "Brown_Spot",
+      "closest": "Brown_Spot",
+      "conf": 0.89
+    },
+    "08_farmers_window_lesion.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Brown_Spot",
+      "conf": 0.416
+    },
+    "09_two_spots_b.jpg": {
+      "status": "ok",
+      "label": "Brown_Spot",
+      "closest": "Brown_Spot",
+      "conf": 0.89
+    },
+    "10_streak_leaf.jpg": {
+      "status": "ok",
+      "label": "Brown_Spot",
+      "closest": "Brown_Spot",
+      "conf": 0.953
+    },
+    "11_blast_single_eye.webp": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Brown_Spot",
+      "conf": 0.602
+    },
+    "12_cochliobolus_small.jpg": {
+      "status": "not_sure",
+      "label": null,
+      "closest": "Narrow_Brown_Spot",
+      "conf": 0.734
+    },
+    "13_streak_leaf_b.jpg": {
+      "status": "ok",
+      "label": "Brown_Spot",
+      "closest": "Brown_Spot",
+      "conf": 0.953
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Images removed after manual review (one path per line, relative to the dataset folder).
+# Same leaf appears under two different class folders, so the label is unreliable.
+# Review pair #4 and #9 (Narrow_Brown_Spot vs Normal_Leaf), checked by Rahad on 2026-11-17.
+Narrow_Brown_Spot/IMG_20241031_140745.jpg
+Narrow_Brown_Spot/IMG_20241031_140744.jpg
+Normal_Leaf/IMG_20241031_140742.jpg

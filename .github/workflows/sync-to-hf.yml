@@ -1,0 +1,22 @@
+name: Deploy to Hugging Face Space
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Push a clean snapshot to the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_SPACE: ${{ vars.HF_SPACE }}
+        run: |
+          git config user.email "ci@example.com" && git config user.name "ci"
+          git checkout --orphan hf-deploy
+          git lfs install
+          git lfs track "*.pt" "*.npz" "*.wasm" "*.onnx" "*.jpg" "*.jpeg" "*.png" "*.webp" "*.pdf"
+          git add -A
+          git commit -qm "Deploy ${GITHUB_SHA}"
+          git push --force "https://user:${HF_TOKEN}@huggingface.co/spaces/${HF_SPACE}" hf-deploy:main

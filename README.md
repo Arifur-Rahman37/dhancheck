@@ -1,3 +1,14 @@
+---
+title: DhanCheck
+emoji: 🌾
+colorFrom: green
+colorTo: yellow
+sdk: docker
+app_port: 7860
+pinned: false
+short_description: Rice leaf disease helper for farmers (SE331 capstone demo)
+---
+
 # DhanCheck
 
 Rice-leaf disease helper for farmers (SE331 capstone, Daffodil International University).

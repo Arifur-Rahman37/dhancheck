@@ -1,0 +1,5 @@
+# Only to (re)make the offline phone model:  pip install -r requirements-export.txt  &&  python -m ml.export_onnx
+# The server and the demo do not need these: they only serve models/efficientnet_b0.onnx if it exists.
+-r requirements-api.txt
+onnx>=1.16
+onnxruntime>=1.18

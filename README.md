@@ -19,8 +19,15 @@ Rice-leaf disease helper for farmers (SE331 capstone, Daffodil International Uni
 | Area dashboard | totals by disease/area with k >= 5 anonymity, early-warning flags (**simulated** demo data) |
 | Admin | approve officers, revenue (simulated), summary, create upazila accounts, replace the model file without restart |
 | Privacy/terms | draft pages |
-| Tests | `pytest` (109) and `vitest` (43) |
+| Voice | speak a question, listen to answers and results (browser speech API; our server never gets audio; Chrome's speech service does; **not tested on a real phone**) |
+| Expert-label loop | farmer gives a photo per-photo with consent, two officers label it blind, admin sees the live model against those labels and exports a locked test set (**no real submissions yet**) |
+| Field diary | plot names and simple on-phone counts ("same disease twice in 14 days", "check again"); stays on the phone, no push messages |
+| Live voice call | farmer and the booked officer talk from the app (audio only, peer to peer, no recording; the server only passes connection messages). **Tested with two browsers and a fake microphone, not on real phones; needs a TURN server for many mobile networks** |
+| Check with no internet | after "keep it on this phone" (about 37 MB, once, https or localhost) photos are checked by the model on the phone with the same rules as the server; no heat-map. **Same answer as the server on 138 of 138 test photos; speed measured on a desktop only** |
+| Tests | `pytest` (168) and `vitest` (170); real-browser scripts in `tests/e2e/` |
 
+The five newest features (voice, expert labels, field diary, live call, offline check), with demo steps and honest limits: `docs/NEW_FEATURES_BN.md`; details: `docs/LIVE_CALL_BN.md`, `docs/OFFLINE_BN.md`.
+For the offline check, `models/efficientnet_b0.onnx` (+ `.onnx.json`) must exist: it is in the zip; to remake it after changing the model run `pip install -r requirements-export.txt` and `python -m ml.export_onnx`. Without the file the rest of the app works as before.
 Status of every proposal requirement (FR1-FR20, AI1-AI10), including what is NOT built: `docs/FEATURE_STATUS.md`.
 Knowledge-base sources and review checklist: `docs/KB_SOURCES.md`. Assistant test: `docs/ASSISTANT_EVAL.md`.
 Early-warning simulation: `docs/EARLY_WARNING_EVAL.md`. Model results: `docs/RESULTS.md`.
@@ -53,6 +60,16 @@ On the new field photos (Dhan-Shomadhan test, 127 photos): ~72% right, almost ne
 of them; the model before this update was right on only 17% of them. On 13 photos from the web the model answers 5 and says
 "not sure" for 8: safe, but NOT reliable. The previous model is in `models_optional/old_v2/` (answers more web photos,
 but is confidently wrong on field photos).
+
+## Our own analysis of the secondary data (what the team contributed)
+The photos come from three published datasets. What is ours: the data audit, a study of what goes wrong with such data, the fix, the
+safe "not sure" design, the full app, and tools for collecting the team's own locked field test set.
+* `docs/CONTRIBUTIONS_BN.md` - what is ours vs. not, with evidence, limits, and likely questions (Bangla)
+* `docs/STUDY_SECONDARY_DATA.md` + `docs/figures/` - copies/leakage (21% of random-split test photos have a near-copy), dataset shift (99% inside one dataset, 40% on the other), adding field photos (28% to 78% on Dhan-Shomadhan test photos with frozen features), risk-coverage of the "not sure" rule. Frozen-feature proxy, small test sets: read its section 7 first.
+* `docs/FIELD_DATA_PROTOCOL_BN.md` - how to collect and expert-label the team's own field photos; then
+  `python -m ml.primary_ingest --raw data/primary_raw --out data/primary` and `python -m ml.primary_eval --data data/primary --tag final_v5`
+* In the app: the footer / menu link "Data & model" (credits, licences, numbers with intervals, limitations)
+* Not done: the fine-tuned comparison of three networks (`bash tools/ai3_compare.sh` on a GPU machine), own field photos, expert label check.
 
 ## Re-train / re-build (optional)
     pip install -r requirements-ml.txt

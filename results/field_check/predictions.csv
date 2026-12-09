@@ -1,0 +1,8 @@
+file,verdict,top1,p1,top2,p2
+368502904_c2228f29af_b.jpg,NOT SURE,Blast,0.644,Narrow_Brown_Spot,0.286
+brown-spot-of-rice-rice-1.jpg,NOT SURE,Brown_Spot,0.648,Blast,0.207
+images (6).jpeg,NOT SURE,Brown_Spot,0.758,Blast,0.192
+images (7).jpeg,Brown_Spot,Brown_Spot,0.96,Blast,0.028
+images (8).jpeg,NOT SURE,Blast,0.526,Tungro,0.351
+images (9).jpeg,NOT SURE,Brown_Spot,0.402,Blast,0.329
+rice-blast-lesions.webp,Brown_Spot,Brown_Spot,0.873,Tungro,0.107

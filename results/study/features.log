@@ -1,0 +1,13 @@
+  loaded 0/4288
+  loaded 500/4288
+  loaded 1000/4288
+  loaded 1500/4288
+  loaded 2000/4288
+  loaded 2500/4288
+  loaded 3000/4288
+  loaded 3500/4288
+  loaded 4000/4288
+images loaded in 7s
+efficientnet_b0: (4288, 1280) in 80s
+mobilenet_v2: (4288, 1280) in 58s
+downloading https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-rsb-weights/resnet50_a1_0-14fe96d1.pth

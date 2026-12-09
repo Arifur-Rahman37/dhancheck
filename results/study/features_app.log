@@ -1,0 +1,8 @@
+  loaded 0/4288
+  loaded 1000/4288
+  loaded 2000/4288
+  loaded 3000/4288
+  loaded 4000/4288
+6955 views loaded in 8s
+efficientnet_b0: (4288, 1280) in 83s
+mobilenet_v2: (4288, 1280) in 55s

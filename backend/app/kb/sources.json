@@ -1,0 +1,74 @@
+[
+ {
+  "id": "S1",
+  "title": "How to Identify a Disease and Its Causes (Major diseases of the rice plant)",
+  "org": "PhilRice / IRRI Rice Knowledge Bank",
+  "url": "https://www.philrice.gov.ph/wp-content/uploads/2023/02/Major-diseases-of-the-rice-plant-in-the-Philippines.pdf",
+  "accessed": "2026-11-27",
+  "notes": "Blast, bacterial leaf blight, sheath blight, tungro: favouring conditions and management."
+ },
+ {
+  "id": "S2",
+  "title": "Diseases Information - Rice",
+  "org": "BAMIS, Department of Agricultural Extension (DAE), Bangladesh",
+  "url": "https://www.bamis.gov.bd/en/diseases/1/all/76/",
+  "accessed": "2026-11-27",
+  "notes": "Bangladesh weather conditions that favour each disease and the crop stage at risk. The page has no symptom text."
+ },
+ {
+  "id": "S3",
+  "title": "Brown spot (Rice Research and Development Institute disease notes)",
+  "org": "Department of Agriculture, Sri Lanka",
+  "url": "https://doa.gov.lk/?p=25372",
+  "accessed": "2026-11-27",
+  "notes": "Brown spot: cause, symptoms, seed-borne spread, favouring conditions, cultural management."
+ },
+ {
+  "id": "S4",
+  "title": "Narrow brown leaf spot (Rice Research and Development Institute disease notes)",
+  "org": "Department of Agriculture, Sri Lanka",
+  "url": "https://doa.gov.lk/?p=25430",
+  "accessed": "2026-11-27",
+  "notes": "Narrow brown leaf spot: cause, symptoms, management."
+ },
+ {
+  "id": "S5",
+  "title": "Rice blast (fact sheet 252)",
+  "org": "Pacific Pests, Pathogens & Weeds (ACIAR / Pacific Community), Lucid Central",
+  "url": "https://apps.lucidcentral.org/pppw_v10/text/web_full/entities/rice_blast_252.htm",
+  "accessed": "2026-11-27",
+  "notes": "Blast: cause, symptoms, spread, survival, conditions, management."
+ },
+ {
+  "id": "S6",
+  "title": "Rice bacterial leaf blight (fact sheet 418)",
+  "org": "Pacific Pests, Pathogens & Weeds (ACIAR / Pacific Community), Lucid Central",
+  "url": "https://apps.lucidcentral.org/ppp_v9/pdf/web_full/rice_bacterial_leaf_blight_418.pdf",
+  "accessed": "2026-11-27",
+  "notes": "Bacterial leaf blight: cause, symptoms, spread, survival, management."
+ },
+ {
+  "id": "S7",
+  "title": "Rice green leafhopper (fact sheet 417)",
+  "org": "Pacific Pests, Pathogens & Weeds (ACIAR / Pacific Community), Lucid Central",
+  "url": "https://apps.lucidcentral.org/ppp_v9/pdf/web_full/rice_green_leafhopper_417.pdf",
+  "accessed": "2026-11-27",
+  "notes": "Green leafhopper and how it spreads tungro; cultural management."
+ },
+ {
+  "id": "S8",
+  "title": "Rice Sheath Blight (The Plant Health Instructor, vol. 18)",
+  "org": "American Phytopathological Society (Texas A&M AgriLife Research)",
+  "url": "https://apsnet.org/edcenter/pdlessons/Pages/RiceSheath.aspx",
+  "accessed": "2026-11-27",
+  "notes": "Sheath blight: cause, symptoms, survival, conditions, management."
+ },
+ {
+  "id": "PLATFORM",
+  "title": "DhanCheck platform guidance (written by the project team, not an external source)",
+  "org": "DhanCheck project team",
+  "url": "",
+  "accessed": "2026-11-27",
+  "notes": "Photo tips and when to talk to an officer. To be confirmed with an agriculture officer."
+ }
+]

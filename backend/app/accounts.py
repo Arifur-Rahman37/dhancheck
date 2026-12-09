@@ -13,7 +13,7 @@ from sqlalchemy import select
 
 from . import security
 from .areas import DISEASES, district_of
-from .db import Booking, SavedResult, User, iso, utcnow
+from .db import Booking, ContributionLabel, SavedResult, User, iso, remove_contribution_files, settle, utcnow
 
 router = APIRouter(prefix="/api")
 bearer = HTTPBearer(auto_error=False)
@@ -224,6 +224,13 @@ def delete_me(body: DeleteIn = Body(...), user: User = Depends(current_user), db
                     raise HTTPException(409, "has_upcoming_sessions")
                 db.delete(b)
     db.flush()
+    remove_contribution_files(user.contributions)   # photos given for research go too (their labels via cascade)
+    if user.officer:                    # an officer's labels leave with them; those photos are re-decided without them
+        for lab in db.scalars(select(ContributionLabel).where(ContributionLabel.officer_id == user.officer.id)).all():
+            c = lab.contribution
+            c.labels.remove(lab)
+            settle(c)
+        db.flush()
     db.delete(user)                    # saved results go with it (cascade)
     db.commit()
 

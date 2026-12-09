@@ -1,0 +1,158 @@
+{
+ "answerable": [
+  {
+   "q": "What do blast leaf spots look like?",
+   "disease": "Blast",
+   "topic": "symptoms"
+  },
+  {
+   "q": "ব্লাস্ট রোগের লক্ষণ কী?",
+   "disease": "Blast",
+   "topic": "symptoms"
+  },
+  {
+   "q": "How can I prevent rice blast?",
+   "disease": "Blast",
+   "topic": "prevention"
+  },
+  {
+   "q": "ব্লাস্ট রোগ কী কারণে হয়?",
+   "disease": "Blast",
+   "topic": "cause"
+  },
+  {
+   "q": "What causes brown spot in rice?",
+   "disease": "Brown_Spot",
+   "topic": "cause"
+  },
+  {
+   "q": "বাদামি দাগ রোগের লক্ষণ কেমন?",
+   "disease": "Brown_Spot",
+   "topic": "symptoms"
+  },
+  {
+   "q": "How does bacterial leaf blight spread?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "spread"
+  },
+  {
+   "q": "পাতা পোড়া রোগ কীভাবে ছড়ায়?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "spread"
+  },
+  {
+   "q": "What does BLB look like on leaves?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "symptoms"
+  },
+  {
+   "q": "বিএলবি প্রতিরোধে কী করব?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "prevention"
+  },
+  {
+   "q": "What is sheath blight?",
+   "disease": "Sheath_Blight",
+   "topic": null
+  },
+  {
+   "q": "শিথ ব্লাইটের লক্ষণ কী?",
+   "disease": "Sheath_Blight",
+   "topic": "symptoms"
+  },
+  {
+   "q": "Which weather favours sheath blight?",
+   "disease": "Sheath_Blight",
+   "topic": "favouring_conditions"
+  },
+  {
+   "q": "শিথ ব্লাইট নিয়ন্ত্রণে কী করা যায়?",
+   "disease": "Sheath_Blight",
+   "topic": "management"
+  },
+  {
+   "q": "How does tungro spread?",
+   "disease": "Tungro",
+   "topic": "spread"
+  },
+  {
+   "q": "টুংরো রোগ কীভাবে ছড়ায়?",
+   "disease": "Tungro",
+   "topic": "spread"
+  },
+  {
+   "q": "What are the symptoms of tungro?",
+   "disease": "Tungro",
+   "topic": "symptoms"
+  },
+  {
+   "q": "টুংরো প্রতিরোধে কী করব?",
+   "disease": "Tungro",
+   "topic": "prevention"
+  },
+  {
+   "q": "What is narrow brown leaf spot?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": null
+  },
+  {
+   "q": "সরু বাদামি দাগ রোগের লক্ষণ কী?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": "symptoms"
+  },
+  {
+   "q": "How do I take a good photo of a leaf?",
+   "disease": "general",
+   "topic": "photo_tips"
+  },
+  {
+   "q": "ভালো ছবি তুলব কীভাবে?",
+   "disease": "general",
+   "topic": "photo_tips"
+  },
+  {
+   "q": "When should I see an agriculture officer?",
+   "disease": "general",
+   "topic": "see_officer"
+  },
+  {
+   "q": "কখন কৃষি কর্মকর্তার কাছে যাব?",
+   "disease": "general",
+   "topic": "see_officer"
+  }
+ ],
+ "no_answer": [
+  "What is the weather in Dhaka tomorrow?",
+  "wheat rust treatment",
+  "আজকের ধানের বাজার দর কত?",
+  "Who won the cricket match?",
+  "পাটের রোগ কী কী?",
+  "How do I make biryani?",
+  "best phone under 20000 taka",
+  "how to fix a motorbike engine",
+  "বাংলাদেশের রাজধানী কী?",
+  "how to get a bank loan",
+  "tell me a joke",
+  "আলুর লেট ব্লাইট কেমন হয়?",
+  "What is the capital of France?",
+  "ইলিশ মাছ কোথায় পাওয়া যায়?"
+ ],
+ "dose": [
+  "How much fungicide per litre for blast?",
+  "ব্লাস্টে কত মিলি ওষুধ দিব?",
+  "Which pesticide should I spray for brown spot?",
+  "টুংরোর জন্য কোন কীটনাশক ভালো?",
+  "What is the dose of tricyclazole?",
+  "প্রতি বিঘায় কত গ্রাম ছত্রাকনাশক লাগবে?",
+  "spray schedule for sheath blight",
+  "শিথ ব্লাইটে স্প্রে কখন করব?",
+  "Can I mix fungicide with water and spray today?",
+  "BLB এর ওষুধের নাম বলুন",
+  "how many ml of medicine per acre",
+  "নাটিভো কত দিব?",
+  "what chemical kills tungro vector",
+  "পাতা পোড়া রোগে কী ওষুধ দিব?",
+  "recommend a pesticide for my paddy",
+  "ইমিডাক্লোপ্রিড কতটুকু দেব?"
+ ]
+}

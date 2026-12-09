@@ -1,0 +1,614 @@
+[
+ {
+  "id": "blast-01",
+  "disease": "Blast",
+  "topic": "symptoms",
+  "text_en": "Blast leaf spots are oval or diamond-shaped with dark borders and often a yellow halo; as they age the centre turns whitish-grey. Spots can join and the leaves die, so a badly hit field looks scorched.",
+  "text_bn": "ব্লাস্টের পাতার দাগ ডিম্বাকার বা রম্বসের মতো, কিনারা গাঢ় বাদামি, অনেক সময় চারপাশে হলুদ আভা থাকে। পুরনো দাগের মাঝখান সাদাটে-ধূসর হয়ে যায়। দাগ জুড়ে গেলে পাতা মরে যায়, তখন মাঠ পোড়া পোড়া দেখায়।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-02",
+  "disease": "Blast",
+  "topic": "symptoms",
+  "text_en": "Blast leaf spots are elliptical or spindle-shaped with brown borders and grey centres. The disease can also cause rot at the leaf collar and nodes and on the neck, and dark lesions on the panicle that leave grains unfilled.",
+  "text_bn": "ব্লাস্টের পাতার দাগ লম্বাটে, মাঝখান সরু (টাকুর মতো), কিনারা বাদামি আর মাঝখান ধূসর। পাতার গোড়া, গিঁট ও শীষের গলায় পচন এবং শীষে কালচে দাগ হতে পারে, তাতে দানা চিটা থাকে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-03",
+  "disease": "Blast",
+  "topic": "symptoms",
+  "text_en": "Neck rot makes the panicle only partly filled, giving 'whiteheads'. Node rot can kill the plant if the stem breaks. Plants can be killed up to the tillering stage, or grain yield and quality are reduced.",
+  "text_bn": "গলা পচলে শীষ আংশিক ভরা থাকে, সাদা শীষ (হোয়াইট হেড) দেখা যায়। গিঁট পচে ডাঁটা ভেঙে গেলে গাছ মরে যেতে পারে। কুশি অবস্থা পর্যন্ত গাছ মরতে পারে, নয়তো ফলন ও দানার মান কমে।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-04",
+  "disease": "Blast",
+  "topic": "cause",
+  "text_en": "Blast is caused by a fungus called Magnaporthe oryzae.",
+  "text_bn": "ব্লাস্ট রোগ হয় ম্যাগনাপোর্থে ওরাইজি নামের একটি ছত্রাক থেকে।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-05",
+  "disease": "Blast",
+  "topic": "favouring_conditions",
+  "text_en": "Blast is favoured by frequent, long showers and temperatures of about 24-28°C. Leaves must stay wet for about 6-8 hours for the spores to germinate, and humidity near 100 per cent helps infection.",
+  "text_bn": "ঘন ঘন দীর্ঘ বৃষ্টি আর প্রায় ২৪-২৮°C তাপমাত্রায় ব্লাস্ট বাড়ে। স্পোর গজাতে পাতা প্রায় ৬-৮ ঘণ্টা ভেজা থাকা দরকার, আর আর্দ্রতা প্রায় শতভাগ হলে সংক্রমণ সহজ হয়।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-06",
+  "disease": "Blast",
+  "topic": "favouring_conditions",
+  "text_en": "Blast is also favoured by a susceptible variety, cloudy skies with on-and-off rain, long dew periods, too much nitrogen and potassium, and dry (non-flooded) soil. In Bangladesh the DAE weather service lists cool nights (about 16-20°C), warm days (25-30°C), humidity above 90 per cent and cloudy weather as favouring blast.",
+  "text_bn": "রোগ-প্রবণ জাত, মেঘলা আকাশ ও থেমে থেমে বৃষ্টি, দীর্ঘ শিশির, বেশি নাইট্রোজেন ও পটাশ এবং জমিতে পানি না থাকলে ব্লাস্ট বাড়ে। বাংলাদেশে কৃষি সম্প্রসারণ অধিদপ্তরের আবহাওয়া সেবা অনুযায়ী ঠান্ডা রাত (প্রায় ১৬-২০°C), গরম দিন (২৫-৩০°C), ৯০ শতাংশের বেশি আর্দ্রতা ও মেঘলা আবহাওয়ায় ব্লাস্ট হয়।",
+  "source_id": "S2",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-07",
+  "disease": "Blast",
+  "topic": "spread",
+  "text_en": "Blast spores spread in irrigation water and over short and long distances on the wind. The fungus survives between crops in straw and stubble, in or on seed, on volunteer rice plants and on some grasses.",
+  "text_bn": "ব্লাস্টের স্পোর সেচের পানিতে এবং বাতাসে কাছে-দূরে ছড়ায়। খড়-নাড়া, বীজ, ঝরে পড়া ধানের চারা ও কিছু ঘাসে ছত্রাকটি এক মৌসুম থেকে আরেক মৌসুমে বেঁচে থাকে।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-08",
+  "disease": "Blast",
+  "topic": "prevention",
+  "text_en": "Using a resistant or tolerant variety is the main way to control blast.",
+  "text_bn": "ব্লাস্ট দমনের প্রধান উপায় হলো রোগ-সহনশীল বা প্রতিরোধী জাত লাগানো।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-09",
+  "disease": "Blast",
+  "topic": "prevention",
+  "text_en": "Split the nitrogen into parts instead of applying it all at once, and avoid too much nitrogen and potassium. Follow the local fertiliser recommendation.",
+  "text_bn": "নাইট্রোজেন একবারে না দিয়ে কয়েকবারে ভাগ করে দিন, আর বেশি নাইট্রোজেন ও পটাশ এড়িয়ে চলুন। স্থানীয় সার সুপারিশ মানুন।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-10",
+  "disease": "Blast",
+  "topic": "prevention",
+  "text_en": "Space plants so air and sunlight can pass, transplant seedlings instead of broadcasting seed, avoid dense planting, and avoid water stress.",
+  "text_bn": "গাছের মাঝে বাতাস ও আলো চলাচলের জায়গা রাখুন, ছিটিয়ে না বুনে চারা রোপণ করুন, ঘন করে লাগাবেন না এবং পানির টানাপোড়েন এড়ান।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-11",
+  "disease": "Blast",
+  "topic": "prevention",
+  "text_en": "Plant at a time when flowering will not fall in a humid, wet spell, and avoid overlapping crops.",
+  "text_bn": "এমন সময়ে রোপণ করুন যেন ফুল আসার সময় ভেজা ও আর্দ্র আবহাওয়ায় না পড়ে, আর পাশাপাশি আলাদা বয়সের ধান এড়ান।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-12",
+  "disease": "Blast",
+  "topic": "management",
+  "text_en": "Collect and burn or bury crop residue and stubble soon after harvest, and destroy infected residue. Wet-bed seedlings and adding silica to the soil are also listed as management measures.",
+  "text_bn": "ফসল কাটার পর খড়-নাড়া জড়ো করে পুড়িয়ে ফেলুন বা মাটিতে পুঁতে দিন, আক্রান্ত অবশেষ নষ্ট করুন। সিলিকা মাটিতে মেশানো ও ভেজা বীজতলা করাও ব্যবস্থাপনার অংশ হিসেবে বলা আছে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-13",
+  "disease": "Blast",
+  "topic": "management",
+  "text_en": "Chemical control of blast exists in the official guidelines, but it is costly for small farmers. Ask your local agriculture officer which approved product and dose is right, and do not spray on your own.",
+  "text_bn": "ব্লাস্টের জন্য সরকারি নির্দেশিকায় রাসায়নিক দমনের কথা আছে, তবে ছোট কৃষকের জন্য তা ব্যয়বহুল। কোন অনুমোদিত ওষুধ কত মাত্রায় লাগবে তা স্থানীয় কৃষি কর্মকর্তাকে জিজ্ঞাসা করুন, নিজে থেকে স্প্রে করবেন না।",
+  "source_id": "S5",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blast-14",
+  "disease": "Blast",
+  "topic": "see_officer",
+  "text_en": "Talk to an agriculture officer soon if grey-centred spots are spreading fast, if you see neck or panicle lesions around heading, or if many plants in the field are affected.",
+  "text_bn": "ধূসর মাঝখানের দাগ দ্রুত ছড়ালে, শীষ আসার সময় গলা বা শীষে দাগ দেখা দিলে, অথবা মাঠের অনেক গাছ আক্রান্ত হলে দ্রুত কৃষি কর্মকর্তার সঙ্গে কথা বলুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-01",
+  "disease": "Brown_Spot",
+  "topic": "symptoms",
+  "text_en": "Brown spot makes brown, round-to-oval spots on the leaves, from tiny dark dots to larger ovals with a dark brown edge and a lighter centre. Spots are smaller on young leaves. Leaf sheaths and grain husks can show similar spots.",
+  "text_bn": "ব্রাউন স্পটে পাতায় বাদামি গোল থেকে ডিম্বাকার দাগ পড়ে, ছোট কালো ফোঁটা থেকে শুরু করে গাঢ় বাদামি কিনারা ও হালকা মাঝখানওয়ালা বড় দাগ পর্যন্ত। কচি পাতায় দাগ ছোট হয়। পাতার খোল ও দানার খোসায়ও একই রকম দাগ হতে পারে।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-02",
+  "disease": "Brown_Spot",
+  "topic": "symptoms",
+  "text_en": "Infected grain husks can turn black. Attack on young florets can stop grain filling or give light or chalky grains. Early infection can cause seedling blight, with a thin stand of weak plants.",
+  "text_bn": "আক্রান্ত দানার খোসা কালো হয়ে যেতে পারে। কচি ফুলে আক্রমণ হলে দানা ভরে না, দানা হালকা বা খড়িওঠা হয়। শুরুতে আক্রমণ হলে চারা ঝলসে গিয়ে পাতলা, দুর্বল গাছ হয়।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-03",
+  "disease": "Brown_Spot",
+  "topic": "symptoms",
+  "text_en": "Leaf spots alone are probably not very damaging. The big economic losses come when the panicle and grain are attacked.",
+  "text_bn": "শুধু পাতার দাগে সম্ভবত খুব বেশি ক্ষতি হয় না। বড় অর্থনৈতিক ক্ষতি হয় যখন শীষ ও দানা আক্রান্ত হয়।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-04",
+  "disease": "Brown_Spot",
+  "topic": "cause",
+  "text_en": "Brown spot is caused by a fungus, Cochliobolus miyabeanus (also called Bipolaris oryzae).",
+  "text_bn": "ব্রাউন স্পট হয় কক্লিওবোলাস মিয়াবিনাস (বাইপোলারিস ওরাইজি) নামের একটি ছত্রাক থেকে।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-05",
+  "disease": "Brown_Spot",
+  "topic": "spread",
+  "text_en": "The brown spot fungus is carried on seed. Spots appear at seedling emergence but become more common as plants near maturity and the leaves begin to age.",
+  "text_bn": "ব্রাউন স্পটের ছত্রাক বীজের মাধ্যমে বাহিত হয়। চারা গজানোর সময়ই দাগ দেখা দিতে পারে, তবে গাছ পাকার দিকে গেলে ও পাতা বুড়ো হলে দাগ বেশি হয়।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-06",
+  "disease": "Brown_Spot",
+  "topic": "favouring_conditions",
+  "text_en": "Brown spot is favoured by warm weather (roughly 16-36°C), very high humidity, poor soil with low nutrients, salty soil or iron toxicity, and drought. The DAE weather service lists about 28-30°C, high humidity and cloudy weather for Bangladesh.",
+  "text_bn": "গরম আবহাওয়া (প্রায় ১৬-৩৬°C), খুব বেশি আর্দ্রতা, পুষ্টি কম বা লবণাক্ত মাটি, আয়রন বিষক্রিয়া এবং খরায় ব্রাউন স্পট বাড়ে। কৃষি সম্প্রসারণ অধিদপ্তরের আবহাওয়া সেবা বাংলাদেশের জন্য প্রায় ২৮-৩০°C, উচ্চ আর্দ্রতা ও মেঘলা আবহাওয়ার কথা বলে।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-07",
+  "disease": "Brown_Spot",
+  "topic": "prevention",
+  "text_en": "Use certified, disease-free seed, treat seed with hot water, and do not add straw from an infected crop to the field.",
+  "text_bn": "প্রত্যয়িত রোগমুক্ত বীজ ব্যবহার করুন, বীজ গরম পানিতে শোধন করুন, আর আক্রান্ত ফসলের খড় জমিতে মেশাবেন না।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-08",
+  "disease": "Brown_Spot",
+  "topic": "prevention",
+  "text_en": "Feed the crop using the recommended urea rates or a leaf colour chart, add organic fertiliser to improve poor soil, manage weeds, level the land properly and rotate crops.",
+  "text_bn": "সুপারিশকৃত ইউরিয়া বা পাতার রঙের চার্ট দেখে সার দিন, দুর্বল মাটিতে জৈব সার দিন, আগাছা দমন করুন, জমি সমান করুন এবং ফসল পর্যায়ক্রমে বদলান।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-09",
+  "disease": "Brown_Spot",
+  "topic": "management",
+  "text_en": "A protective seed treatment with a chemical is mentioned in official notes. Ask your agriculture officer which approved product and dose to use; do not choose one yourself.",
+  "text_bn": "সরকারি নোটে রাসায়নিক দিয়ে বীজ শোধনের কথা আছে। কোন অনুমোদিত ওষুধ কত মাত্রায় ব্যবহার করবেন তা কৃষি কর্মকর্তাকে জিজ্ঞাসা করুন, নিজে বেছে নেবেন না।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "brownspot-10",
+  "disease": "Brown_Spot",
+  "topic": "see_officer",
+  "text_en": "Talk to an agriculture officer if spots are on the panicle or grains, if the seedlings are thin and weak, or if the soil is poor, salty or very dry.",
+  "text_bn": "শীষ বা দানায় দাগ দেখলে, চারা পাতলা ও দুর্বল হলে, অথবা মাটি দুর্বল, লবণাক্ত বা খুব শুকনো হলে কৃষি কর্মকর্তার সঙ্গে কথা বলুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-01",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "symptoms",
+  "text_en": "Narrow brown leaf spot makes light to dark brown, narrow, line-shaped lesions running along the leaf veins, about 2-10 mm long and 1-1.5 mm wide, on leaf blades and upper leaf sheaths.",
+  "text_bn": "সরু বাদামি দাগ রোগে পাতা ও উপরের খোলে হালকা থেকে গাঢ় বাদামি, সরু, শিরার সমান্তরাল দাগ পড়ে, দৈর্ঘ্য প্রায় ২-১০ মিলিমিটার ও প্রস্থ ১-১.৫ মিলিমিটার।",
+  "source_id": "S4",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-02",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "symptoms",
+  "text_en": "On very susceptible varieties the lesions can grow and join into brown, line-shaped dead areas. Lesions can also appear on grain husks and on the small stalks of the panicle. Leaf sheaths can show a net-like discolouration.",
+  "text_bn": "খুব সংবেদনশীল জাতে দাগ বড় হয়ে জুড়ে গিয়ে বাদামি রেখার মতো মরা অংশ তৈরি করতে পারে। দানার খোসা ও শীষের ছোট বোঁটায়ও দাগ হতে পারে। পাতার খোলে জালের মতো বিবর্ণতা দেখা যেতে পারে।",
+  "source_id": "S4",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-03",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "cause",
+  "text_en": "Narrow brown leaf spot is caused by a fungus, Sphaerulina oryzina (also listed as Cercospora janseana).",
+  "text_bn": "সরু বাদামি দাগ রোগ হয় স্ফেরুলিনা ওরাইজিনা (সার্কোস্পোরা জানসেনা নামেও উল্লেখ আছে) ছত্রাক থেকে।",
+  "source_id": "S4",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-04",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "favouring_conditions",
+  "text_en": "How bad narrow brown leaf spot gets changes from year to year and with the variety, and it increases as the plants approach maturity. Severe attacks can cause leaf death, early ripening, lower yield and lodging.",
+  "text_bn": "সরু বাদামি দাগ কতটা গুরুতর হবে তা বছর ও জাত ভেদে বদলায়, আর গাছ পাকার কাছাকাছি গেলে বাড়ে। গুরুতর আক্রমণে পাতা মরে যায়, আগেভাগে পেকে যায়, ফলন কমে এবং গাছ হেলে পড়ে।",
+  "source_id": "S4",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-05",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "prevention",
+  "text_en": "Use certified, disease-free seed, manage weeds, and do not add diseased straw to the field. Feed the crop with urea at the recommended rate or by the leaf colour chart.",
+  "text_bn": "প্রত্যয়িত রোগমুক্ত বীজ ব্যবহার করুন, আগাছা দমন করুন এবং রোগাক্রান্ত খড় জমিতে মেশাবেন না। সুপারিশকৃত মাত্রায় বা পাতার রঙের চার্ট দেখে ইউরিয়া দিন।",
+  "source_id": "S4",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-06",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "prevention",
+  "text_en": "If the last crop was infected, add organic fertiliser and burnt paddy husk to the soil when preparing the land for the next crop.",
+  "text_bn": "আগের ফসল আক্রান্ত হলে পরের ফসলের জমি তৈরির সময় মাটিতে জৈব সার ও পোড়া ধানের তুষ মেশান।",
+  "source_id": "S4",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "nbs-07",
+  "disease": "Narrow_Brown_Spot",
+  "topic": "see_officer",
+  "text_en": "Talk to an agriculture officer if the line-shaped spots join up, cover many leaves, or if you are not sure whether it is narrow brown spot or brown spot.",
+  "text_bn": "সরু দাগ জুড়ে গেলে, অনেক পাতা ঢেকে গেলে, অথবা এটা সরু বাদামি দাগ না ব্রাউন স্পট সে বিষয়ে নিশ্চিত না হলে কৃষি কর্মকর্তার সঙ্গে কথা বলুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-01",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "symptoms",
+  "text_en": "Bacterial leaf blight starts as grey-green streaks at the leaf tips and edges. The streaks turn yellowish-white with wavy edges, and the leaves wilt, dry out and die.",
+  "text_bn": "ব্যাকটেরিয়াজনিত পাতা পোড়া শুরু হয় পাতার ডগা ও কিনারায় ধূসর-সবুজ রেখা দিয়ে। রেখা হলুদাভ-সাদা হয়ে যায়, কিনারা ঢেউ খেলানো থাকে, আর পাতা নেতিয়ে শুকিয়ে মরে যায়।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-02",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "symptoms",
+  "text_en": "In young transplanted rice the infection can spread through the whole plant (called kresek): the leaves wilt and the plant may die. From tillering to heading, water-soaked stripes along the leaf edges turn yellow and spread across the leaf blade.",
+  "text_bn": "রোপা ধানের কচি অবস্থায় সংক্রমণ পুরো গাছে ছড়িয়ে যেতে পারে (ক্রেসেক): পাতা নেতিয়ে পড়ে এবং গাছ মরে যেতে পারে। কুশি থেকে শীষ আসা পর্যন্ত পাতার কিনারায় পানি-ভেজা ডোরা হলুদ হয়ে পাতার পুরো ফলকে ছড়ায়।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-03",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "symptoms",
+  "text_en": "Milky drops of bacterial ooze can form on the streaks and dry into a crust. Wavy leaf margins help to tell it from similar diseases with straight margins.",
+  "text_bn": "রেখার উপর দুধের মতো ব্যাকটেরিয়ার ফোঁটা জমে শুকিয়ে আস্তরণ হতে পারে। ঢেউ খেলানো কিনারা দেখে একে সোজা কিনারার অন্য রোগ থেকে আলাদা করা যায়।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-04",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "cause",
+  "text_en": "Bacterial leaf blight is caused by a bacterium, Xanthomonas oryzae pv. oryzae, not by a fungus.",
+  "text_bn": "ব্যাকটেরিয়াজনিত পাতা পোড়া রোগ হয় জ্যান্থোমোনাস ওরাইজি পিভি ওরাইজি নামের ব্যাকটেরিয়া থেকে, ছত্রাক থেকে নয়।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-05",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "spread",
+  "text_en": "The bacteria spread inside a field through irrigation water, flood water and wind-driven rain, and enter through wounds. Over long distances they probably travel on seed. They survive in seed and on weeds such as Leersia, and for only about a month in dry soil or crop residue.",
+  "text_bn": "ব্যাকটেরিয়া মাঠের ভেতরে সেচের পানি, বন্যার পানি এবং বাতাসে ওড়া বৃষ্টির ছিটায় ছড়ায় এবং ক্ষত দিয়ে ঢোকে। দূরে সম্ভবত বীজের মাধ্যমে যায়। বীজ ও লিয়ার্সিয়া জাতীয় আগাছায় বেঁচে থাকে, আর শুকনো মাটি বা অবশেষে মাত্র প্রায় এক মাস টিকে।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-06",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "favouring_conditions",
+  "text_en": "The disease is favoured by temperatures of about 25-34°C, humidity above 70 per cent, cloudy and rainy weather, too much nitrogen, and continuous flooding. The DAE weather service lists about 28-30°C, 80-90 per cent humidity and heavy rain for Bangladesh.",
+  "text_bn": "প্রায় ২৫-৩৪°C তাপমাত্রা, ৭০ শতাংশের বেশি আর্দ্রতা, মেঘলা ও বৃষ্টির আবহাওয়া, বেশি নাইট্রোজেন এবং একটানা জলাবদ্ধতায় রোগটি বাড়ে। কৃষি সম্প্রসারণ অধিদপ্তরের আবহাওয়া সেবা বাংলাদেশের জন্য প্রায় ২৮-৩০°C, ৮০-৯০ শতাংশ আর্দ্রতা ও ভারী বৃষ্টির কথা বলে।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-07",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "prevention",
+  "text_en": "Use resistant or tolerant varieties and seed from healthy plants or certified seed. Handle seedlings gently when transplanting, because wounds let the bacteria in.",
+  "text_bn": "রোগ-সহনশীল জাত এবং সুস্থ গাছের বা প্রত্যয়িত বীজ ব্যবহার করুন। চারা রোপণের সময় আলতো হাতে নিন, কারণ ক্ষত দিয়েই ব্যাকটেরিয়া ঢোকে।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-08",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "prevention",
+  "text_en": "Drain the field well and avoid keeping it flooded for long; one source suggests keeping a shallow water level. Use fertiliser at the recommended rate and avoid too much nitrogen. Control weeds.",
+  "text_bn": "জমির পানি ভালোভাবে নিষ্কাশন করুন, দীর্ঘ সময় জলাবদ্ধ রাখবেন না; একটি উৎসে অল্প গভীরতার পানি রাখার পরামর্শ আছে। সুপারিশকৃত মাত্রায় সার দিন, বেশি নাইট্রোজেন এড়ান এবং আগাছা দমন করুন।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-09",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "management",
+  "text_en": "After harvest, plough stubble, straw and volunteer seedlings under the soil and let the fallow field dry out.",
+  "text_bn": "ফসল কাটার পর নাড়া, খড় ও ঝরে পড়া চারা চাষ দিয়ে মাটিতে মিশিয়ে দিন এবং পতিত জমি শুকাতে দিন।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-10",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "management",
+  "text_en": "Official notes say chemical control of this disease is costly and has not been shown to work well. Ask your agriculture officer before using any product.",
+  "text_bn": "সরকারি নোটে বলা আছে এই রোগে রাসায়নিক দমন ব্যয়বহুল এবং ভালো কাজ করে বলে প্রমাণিত নয়। কোনো ওষুধ ব্যবহারের আগে কৃষি কর্মকর্তাকে জিজ্ঞাসা করুন।",
+  "source_id": "S6",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "blb-11",
+  "disease": "Bacterial_Leaf_Blight",
+  "topic": "see_officer",
+  "text_en": "Talk to an agriculture officer soon if seedlings are wilting and dying, if streaks are spreading across many plants after heavy rain or wind, or if you want to confirm it is bacterial and not a fungus.",
+  "text_bn": "চারা নেতিয়ে মরতে থাকলে, ভারী বৃষ্টি বা ঝড়ের পর অনেক গাছে রেখা ছড়ালে, অথবা এটা ব্যাকটেরিয়া না ছত্রাক তা নিশ্চিত করতে চাইলে দ্রুত কৃষি কর্মকর্তার সঙ্গে কথা বলুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-01",
+  "disease": "Sheath_Blight",
+  "topic": "symptoms",
+  "text_en": "Sheath blight starts as water-soaked, greenish-grey spots on the leaf sheath at or just above the water line. The spots grow and join, with grey-white centres and tan to dark brown borders, and spread upward to the leaves.",
+  "text_bn": "শিথ ব্লাইট শুরু হয় পানির লাইনে বা তার ঠিক উপরে পাতার খোলে পানি-ভেজা, সবুজাভ-ধূসর দাগ দিয়ে। দাগ বড় হয়ে জুড়ে যায়, মাঝখান ধূসর-সাদা আর কিনারা হালকা থেকে গাঢ় বাদামি, এবং উপরের দিকে পাতায় ছড়ায়।",
+  "source_id": "S8",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-02",
+  "disease": "Sheath_Blight",
+  "topic": "symptoms",
+  "text_en": "The leaf lesions can form bands and join, blighting the leaf. Infection of the flag leaf can affect how the panicle comes out. The fungus can also weaken the stem, causing lodging.",
+  "text_bn": "পাতার দাগ ডোরার মতো হয়ে জুড়ে গিয়ে পাতা ঝলসে দিতে পারে। পতাকা পাতা আক্রান্ত হলে শীষ বের হওয়া বাধা পেতে পারে। ছত্রাক ডাঁটা দুর্বল করে গাছ হেলে পড়ার কারণও হতে পারে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-03",
+  "disease": "Sheath_Blight",
+  "topic": "cause",
+  "text_en": "Sheath blight is caused by a fungus that lives in the soil, Rhizoctonia solani. White web-like threads and small round bodies (sclerotia, 1-3 mm, white turning brown) form on infected sheaths and leaves.",
+  "text_bn": "শিথ ব্লাইট হয় মাটিতে থাকা রাইজোকটোনিয়া সোলানি ছত্রাক থেকে। আক্রান্ত খোল ও পাতায় সাদা জালের মতো সুতা এবং ছোট গোল দানা (স্ক্লেরোশিয়া, ১-৩ মিলিমিটার, সাদা থেকে বাদামি) তৈরি হয়।",
+  "source_id": "S8",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-04",
+  "disease": "Sheath_Blight",
+  "topic": "spread",
+  "text_en": "The sclerotia and infected plant debris are the main source of infection. Moving water carries them, and they touch the leaf sheaths when they float on the water surface. Lesions spread to upper sheaths and to leaves that touch infected parts.",
+  "text_bn": "স্ক্লেরোশিয়া ও আক্রান্ত গাছের অবশেষই সংক্রমণের প্রধান উৎস। চলমান পানি এগুলো বয়ে নেয় এবং পানির উপর ভাসতে ভাসতে পাতার খোলে লাগে। আক্রান্ত অংশ ছুঁয়ে থাকা উপরের খোল ও পাতায় দাগ ছড়ায়।",
+  "source_id": "S8",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-05",
+  "disease": "Sheath_Blight",
+  "topic": "favouring_conditions",
+  "text_en": "Sheath blight is favoured by warm weather (about 28-32°C), humidity of 95 per cent or more, dense stands, too much nitrogen, susceptible semi-dwarf varieties, and short rotations with non-host crops. The DAE weather service lists the maximum tillering to dough stages as the period of risk in Bangladesh.",
+  "text_bn": "উষ্ণ আবহাওয়া (প্রায় ২৮-৩২°C), ৯৫ শতাংশ বা তার বেশি আর্দ্রতা, ঘন গাছ, বেশি নাইট্রোজেন, রোগ-প্রবণ বামন জাত এবং ধান ছাড়া অন্য ফসলের সঙ্গে ছোট আবর্তনে শিথ ব্লাইট বাড়ে। কৃষি সম্প্রসারণ অধিদপ্তরের আবহাওয়া সেবা অনুযায়ী বাংলাদেশে সর্বোচ্চ কুশি থেকে দুধ অবস্থা পর্যন্ত ঝুঁকি থাকে।",
+  "source_id": "S8",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-06",
+  "disease": "Sheath_Blight",
+  "topic": "prevention",
+  "text_en": "Use resistant or moderately resistant varieties (no variety is fully resistant). Avoid a high seeding rate and too much nitrogen, so the plant canopy does not become too dense. Use a wider spacing and feed by the leaf colour chart.",
+  "text_bn": "রোগ-প্রতিরোধী বা মাঝারি প্রতিরোধী জাত ব্যবহার করুন (কোনো জাতই পুরোপুরি প্রতিরোধী নয়)। বেশি বীজ ও বেশি নাইট্রোজেন এড়ান যাতে গাছের ঘনত্ব বেশি না হয়। চারার মাঝে বেশি দূরত্ব দিন এবং পাতার রঙের চার্ট দেখে সার দিন।",
+  "source_id": "S8",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-07",
+  "disease": "Sheath_Blight",
+  "topic": "prevention",
+  "text_en": "Drain the field at maximum tillering, dry the field after harvest, plough deeply to bury stubble and weeds, and expose the soil to sunlight. Fallow periods and avoiding continuous rice help reduce the fungus in the soil.",
+  "text_bn": "সর্বোচ্চ কুশি অবস্থায় জমির পানি সরিয়ে দিন, ফসল কাটার পর জমি শুকান, নাড়া ও আগাছা মাটিতে পুঁতে দিতে গভীর চাষ দিন এবং মাটিতে রোদ লাগতে দিন। পতিত রাখা ও একটানা ধান না করলে মাটিতে ছত্রাক কমে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-08",
+  "disease": "Sheath_Blight",
+  "topic": "management",
+  "text_en": "Check the field regularly from panicle formation to heading. Chemical control is mentioned in official notes; ask your agriculture officer for the approved product and dose.",
+  "text_bn": "শীষ তৈরি থেকে শীষ আসা পর্যন্ত নিয়মিত মাঠ দেখুন। সরকারি নোটে রাসায়নিক দমনের কথা আছে; অনুমোদিত ওষুধ ও মাত্রা কৃষি কর্মকর্তার কাছ থেকে জেনে নিন।",
+  "source_id": "S8",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "sheath-09",
+  "disease": "Sheath_Blight",
+  "topic": "see_officer",
+  "text_en": "Talk to an agriculture officer if the spots climb quickly toward the flag leaf, if plants start to fall over, or if the field is dense and humid.",
+  "text_bn": "দাগ দ্রুত পতাকা পাতার দিকে উঠলে, গাছ হেলে পড়তে শুরু করলে, অথবা মাঠ ঘন ও স্যাঁতসেঁতে হলে কৃষি কর্মকর্তার সঙ্গে কথা বলুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-01",
+  "disease": "Tungro",
+  "topic": "symptoms",
+  "text_en": "Tungro makes the young leaves mottled and the older leaves turn yellow to yellow-orange. Plants are stunted and make slightly fewer tillers.",
+  "text_bn": "টুংরোতে কচি পাতায় ছোপ ছোপ দাগ হয়, আর পুরনো পাতা হলুদ থেকে হলুদ-কমলা হয়ে যায়। গাছ খাটো থাকে এবং কুশি কিছুটা কম হয়।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-02",
+  "disease": "Tungro",
+  "topic": "symptoms",
+  "text_en": "In the field, tungro-infected plants first appear here and there, then in clusters around the first infected spot.",
+  "text_bn": "মাঠে টুংরোর গাছ প্রথমে এখানে-ওখানে দেখা যায়, পরে প্রথম আক্রান্ত জায়গার চারপাশে গুচ্ছ আকারে বাড়ে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-03",
+  "disease": "Tungro",
+  "topic": "cause",
+  "text_en": "Tungro is a virus disease (rice tungro viruses). It is spread by the green leafhopper, an insect, and not by a fungus or a bacterium.",
+  "text_bn": "টুংরো একটি ভাইরাসজনিত রোগ (রাইস টুংরো ভাইরাস)। এটি ছত্রাক বা ব্যাকটেরিয়া থেকে নয়, সবুজ পাতাফড়িং নামের পোকার মাধ্যমে ছড়ায়।",
+  "source_id": "S7",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-04",
+  "disease": "Tungro",
+  "topic": "spread",
+  "text_en": "Green leafhoppers carry the viruses from sick plants to healthy ones. The virus stays in the insect only for a short time (leafhoppers lose the ability to pass it on within about 2 weeks), and the females only travel about 1 km.",
+  "text_bn": "সবুজ পাতাফড়িং অসুস্থ গাছ থেকে সুস্থ গাছে ভাইরাস বয়ে নেয়। ভাইরাস পোকার শরীরে অল্প সময়ই থাকে (প্রায় ২ সপ্তাহের মধ্যে সংক্রমণের ক্ষমতা হারায়), আর স্ত্রী পোকা প্রায় ১ কিলোমিটার পর্যন্তই উড়ে যায়।",
+  "source_id": "S7",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-05",
+  "disease": "Tungro",
+  "topic": "favouring_conditions",
+  "text_en": "Tungro is favoured by a susceptible variety, an infected field nearby with green leafhoppers, continuous or uneven planting dates, no fallow period, and crops at the vegetative to tillering stage.",
+  "text_bn": "রোগ-প্রবণ জাত, কাছের আক্রান্ত মাঠে সবুজ পাতাফড়িংয়ের উপস্থিতি, একটানা বা আগে-পরে রোপণ, পতিত সময় না থাকা এবং গাছ বৃদ্ধি থেকে কুশি অবস্থায় থাকলে টুংরো বাড়ে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-06",
+  "disease": "Tungro",
+  "topic": "prevention",
+  "text_en": "Plant at the same time as your neighbours so crops do not overlap, and keep a rice-free or fallow period (about one month in affected areas) so the leafhopper numbers drop.",
+  "text_bn": "প্রতিবেশীদের সঙ্গে একই সময়ে রোপণ করুন যাতে ফসল আগে-পরে না হয়, আর ধানহীন বা পতিত সময় (আক্রান্ত এলাকায় প্রায় এক মাস) রাখুন যাতে পাতাফড়িং কমে।",
+  "source_id": "S7",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-07",
+  "disease": "Tungro",
+  "topic": "prevention",
+  "text_en": "Use resistant varieties and rotate varieties. Use seedlings older than 3 weeks, keep nurseries away from rice fields and possible sources of infection, remove grasses around the field, and avoid too much nitrogen.",
+  "text_bn": "রোগ-প্রতিরোধী জাত লাগান এবং জাত বদলে বদলে চাষ করুন। ৩ সপ্তাহের বেশি বয়সের চারা ব্যবহার করুন, বীজতলা ধানের মাঠ ও সম্ভাব্য সংক্রমণ উৎস থেকে দূরে রাখুন, মাঠের চারপাশের ঘাস পরিষ্কার করুন এবং বেশি নাইট্রোজেন এড়ান।",
+  "source_id": "S7",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-08",
+  "disease": "Tungro",
+  "topic": "management",
+  "text_en": "After harvest, plough the stubble under, and check regrowth (ratoon) for the disease. Severely affected fields can be ploughed in. In the dry season, rotating with another crop or leaving the land fallow helps. Early detection is important.",
+  "text_bn": "ফসল কাটার পর নাড়া চাষ দিয়ে মাটিতে মিশিয়ে দিন এবং গজিয়ে ওঠা নতুন কুশি (রেটুন) রোগের জন্য দেখুন। খুব বেশি আক্রান্ত মাঠ চাষ দিয়ে মাটিতে মিশিয়ে দেওয়া যায়। শুষ্ক মৌসুমে অন্য ফসল চাষ বা জমি পতিত রাখা কাজে দেয়। দ্রুত রোগ ধরা গুরুত্বপূর্ণ।",
+  "source_id": "S7",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-09",
+  "disease": "Tungro",
+  "topic": "management",
+  "text_en": "Controlling the green leafhopper is the main measure listed by the DAE weather service for tungro. Many natural enemies (small wasps and predators) attack the leafhopper, and insecticides can harm them. Ask your agriculture officer before spraying anything.",
+  "text_bn": "কৃষি সম্প্রসারণ অধিদপ্তরের আবহাওয়া সেবা টুংরোর প্রধান ব্যবস্থা হিসেবে সবুজ পাতাফড়িং দমনের কথা বলে। অনেক প্রাকৃতিক শত্রু (ক্ষুদ্র বোলতা ও শিকারি পোকা) পাতাফড়িং খায়, আর কীটনাশক তাদের ক্ষতি করতে পারে। কিছু স্প্রে করার আগে কৃষি কর্মকর্তাকে জিজ্ঞাসা করুন।",
+  "source_id": "S2",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "tungro-10",
+  "disease": "Tungro",
+  "topic": "see_officer",
+  "text_en": "Talk to an agriculture officer soon if yellow-orange, stunted plants appear in patches, because tungro can spread quickly to nearby fields.",
+  "text_bn": "হলুদ-কমলা, খাটো গাছ থোকা থোকা দেখা দিলে দ্রুত কৃষি কর্মকর্তার সঙ্গে কথা বলুন, কারণ টুংরো আশপাশের মাঠে দ্রুত ছড়াতে পারে।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "normal-01",
+  "disease": "Normal_Leaf",
+  "topic": "symptoms",
+  "text_en": "This photo looks like a healthy leaf with no disease spots seen. A single healthy leaf does not guarantee that the whole field is healthy.",
+  "text_bn": "এই ছবিতে সুস্থ পাতা মনে হচ্ছে, রোগের দাগ দেখা যায়নি। একটি সুস্থ পাতা মানেই পুরো মাঠ সুস্থ নয়।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "normal-02",
+  "disease": "Normal_Leaf",
+  "topic": "prevention",
+  "text_en": "To keep the crop healthy, use clean or certified seed, feed by the recommended rates or leaf colour chart, manage weeds, and keep good water management.",
+  "text_bn": "ফসল সুস্থ রাখতে পরিষ্কার বা প্রত্যয়িত বীজ ব্যবহার করুন, সুপারিশকৃত মাত্রায় বা পাতার রঙের চার্ট দেখে সার দিন, আগাছা দমন করুন এবং পানি ব্যবস্থাপনা ঠিক রাখুন।",
+  "source_id": "S3",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "normal-03",
+  "disease": "Normal_Leaf",
+  "topic": "see_officer",
+  "text_en": "Check different parts of the field regularly. If you later see spots, streaks or yellowing, photograph a leaf again or ask an agriculture officer.",
+  "text_bn": "মাঠের বিভিন্ন জায়গা নিয়মিত দেখুন। পরে দাগ, রেখা বা হলুদ ভাব দেখলে আবার পাতার ছবি তুলুন বা কৃষি কর্মকর্তাকে জিজ্ঞাসা করুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "general-01",
+  "disease": "general",
+  "topic": "photo_tips",
+  "text_en": "For a good photo, take one leaf close up in daylight without shadow, keep the leaf in the middle, hold the phone steady so the photo is not blurry, and a plain background works best.",
+  "text_bn": "ভালো ছবির জন্য দিনের আলোয় ছায়া ছাড়া একটি পাতার কাছ থেকে ছবি তুলুন, পাতা ছবির মাঝখানে রাখুন, ফোন স্থির রাখুন যাতে ঝাপসা না হয়, আর সমান ব্যাকগ্রাউন্ড সবচেয়ে ভালো।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "general-02",
+  "disease": "general",
+  "topic": "see_officer",
+  "text_en": "DhanCheck gives a possible match from a photo. It is decision support and not a replacement for an agriculture expert. If you are worried, many plants are affected, or the result says not sure, talk to an agriculture officer.",
+  "text_bn": "ধান চেক ছবি দেখে একটি সম্ভাব্য ফল দেয়। এটি শুধু সহায়তা, কৃষি বিশেষজ্ঞের বিকল্প নয়। চিন্তিত হলে, অনেক গাছ আক্রান্ত হলে, বা ফল 'নিশ্চিত নই' এলে কৃষি কর্মকর্তার সঙ্গে কথা বলুন।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "general-03",
+  "disease": "general",
+  "topic": "see_officer",
+  "text_en": "Do not buy or spray pesticides only because of an app result. The approved product and the dose must come from your agriculture officer.",
+  "text_bn": "শুধু অ্যাপের ফল দেখে কীটনাশক কিনবেন না বা স্প্রে করবেন না। অনুমোদিত ওষুধ ও মাত্রা কৃষি কর্মকর্তার কাছ থেকে জেনে নিতে হবে।",
+  "source_id": "PLATFORM",
+  "review_status": "draft_needs_expert_review"
+ },
+ {
+  "id": "general-04",
+  "disease": "general",
+  "topic": "prevention",
+  "text_en": "Many rice diseases are made worse by too much nitrogen, dense planting, standing water for a long time, infected straw and stubble, and infected seed. Clean seed, balanced fertiliser and clean fields help against most of them.",
+  "text_bn": "অনেক ধানের রোগ বেশি নাইট্রোজেন, ঘন রোপণ, দীর্ঘ সময় জমে থাকা পানি, আক্রান্ত খড়-নাড়া ও আক্রান্ত বীজে বেড়ে যায়। পরিষ্কার বীজ, সুষম সার ও পরিষ্কার মাঠ বেশিরভাগ রোগ ঠেকাতে সাহায্য করে।",
+  "source_id": "S1",
+  "review_status": "draft_needs_expert_review"
+ }
+]

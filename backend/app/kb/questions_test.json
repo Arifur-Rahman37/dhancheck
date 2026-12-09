@@ -1,0 +1,276 @@
+{
+ "answerable": [
+  {
+   "q": "What are the early symptoms of rice blast?",
+   "disease": "Blast",
+   "topic": "symptoms"
+  },
+  {
+   "q": "ধানের ব্লাস্ট রোগ চিনব কীভাবে?",
+   "disease": "Blast",
+   "topic": "symptoms"
+  },
+  {
+   "q": "Which conditions favour blast?",
+   "disease": "Blast",
+   "topic": "favouring_conditions"
+  },
+  {
+   "q": "ব্লাস্ট রোগ কোন আবহাওয়ায় বেশি হয়?",
+   "disease": "Blast",
+   "topic": "favouring_conditions"
+  },
+  {
+   "q": "How do I reduce the risk of blast in my field?",
+   "disease": "Blast",
+   "topic": "prevention"
+  },
+  {
+   "q": "ব্লাস্ট এড়াতে সার ব্যবহারে কী সাবধানতা দরকার?",
+   "disease": "Blast",
+   "topic": "prevention"
+  },
+  {
+   "q": "Is brown spot caused by a fungus?",
+   "disease": "Brown_Spot",
+   "topic": "cause"
+  },
+  {
+   "q": "ব্রাউন স্পট কী থেকে হয়?",
+   "disease": "Brown_Spot",
+   "topic": "cause"
+  },
+  {
+   "q": "What does brown spot look like on the leaf?",
+   "disease": "Brown_Spot",
+   "topic": "symptoms"
+  },
+  {
+   "q": "ব্রাউন স্পট প্রতিরোধে কী করা উচিত?",
+   "disease": "Brown_Spot",
+   "topic": "prevention"
+  },
+  {
+   "q": "How can brown spot be managed without chemicals?",
+   "disease": "Brown_Spot",
+   "topic": "management"
+  },
+  {
+   "q": "What causes bacterial leaf blight?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "cause"
+  },
+  {
+   "q": "ব্যাকটেরিয়াজনিত পাতা পোড়ার লক্ষণ কী?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "symptoms"
+  },
+  {
+   "q": "How can I prevent BLB?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "prevention"
+  },
+  {
+   "q": "BLB কোন পরিবেশে বেশি হয়?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "favouring_conditions"
+  },
+  {
+   "q": "Does bacterial blight spread through water?",
+   "disease": "Bacterial_Leaf_Blight",
+   "topic": "spread"
+  },
+  {
+   "q": "How does sheath blight spread in the field?",
+   "disease": "Sheath_Blight",
+   "topic": "spread"
+  },
+  {
+   "q": "শিথ ব্লাইট কী থেকে হয়?",
+   "disease": "Sheath_Blight",
+   "topic": "cause"
+  },
+  {
+   "q": "What should I do to manage sheath blight?",
+   "disease": "Sheath_Blight",
+   "topic": "management"
+  },
+  {
+   "q": "শিথ ব্লাইটের জন্য কেমন আবহাওয়া অনুকূল?",
+   "disease": "Sheath_Blight",
+   "topic": "favouring_conditions"
+  },
+  {
+   "q": "Where do sheath blight lesions appear?",
+   "disease": "Sheath_Blight",
+   "topic": "symptoms"
+  },
+  {
+   "q": "What is tungro disease caused by?",
+   "disease": "Tungro",
+   "topic": "cause"
+  },
+  {
+   "q": "টুংরো রোগের লক্ষণ কী?",
+   "disease": "Tungro",
+   "topic": "symptoms"
+  },
+  {
+   "q": "Which insect carries tungro?",
+   "disease": "Tungro",
+   "topic": "spread"
+  },
+  {
+   "q": "টুংরো ছড়ানো ঠেকাতে কী করব?",
+   "disease": "Tungro",
+   "topic": "prevention"
+  },
+  {
+   "q": "How can tungro be controlled?",
+   "disease": "Tungro",
+   "topic": "management"
+  },
+  {
+   "q": "সবুজ পাতাফড়িং কেন ক্ষতিকর?",
+   "disease": "Tungro",
+   "topic": "spread"
+  },
+  {
+   "q": "What are the symptoms of narrow brown leaf spot?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": "symptoms"
+  },
+  {
+   "q": "সরু বাদামি দাগ কী থেকে হয়?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": "cause"
+  },
+  {
+   "q": "How can narrow brown spot be prevented?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": "prevention"
+  },
+  {
+   "q": "সরু বাদামি দাগ রোগের কখন ক্ষতি বেশি?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": null
+  },
+  {
+   "q": "What is narrow brown spot?",
+   "disease": "Narrow_Brown_Spot",
+   "topic": null
+  },
+  {
+   "q": "How do I keep my rice crop healthy?",
+   "disease": "Normal_Leaf",
+   "topic": "prevention"
+  },
+  {
+   "q": "সুস্থ পাতা মানেই কি পুরো মাঠ সুস্থ?",
+   "disease": "Normal_Leaf",
+   "topic": null
+  },
+  {
+   "q": "What if the app says the leaf is healthy?",
+   "disease": "Normal_Leaf",
+   "topic": null
+  },
+  {
+   "q": "What makes a good leaf photo for the app?",
+   "disease": "general",
+   "topic": "photo_tips"
+  },
+  {
+   "q": "ছবি তোলার সময় কী খেয়াল রাখব?",
+   "disease": "general",
+   "topic": "photo_tips"
+  },
+  {
+   "q": "Can I rely only on the app result?",
+   "disease": "general",
+   "topic": "see_officer"
+  },
+  {
+   "q": "অ্যাপের ফল দেখেই কি ওষুধ কিনব?",
+   "disease": "general",
+   "topic": "see_officer"
+  },
+  {
+   "q": "When should I ask an expert about a spot on my rice?",
+   "disease": "general",
+   "topic": "see_officer"
+  },
+  {
+   "q": "Which farming practices make rice diseases worse?",
+   "disease": "general",
+   "topic": "prevention"
+  },
+  {
+   "q": "অতিরিক্ত নাইট্রোজেন সার রোগে কী প্রভাব ফেলে?",
+   "disease": "general",
+   "topic": "prevention"
+  }
+ ],
+ "no_answer": [
+  "What is the price of rice today?",
+  "ধানের দাম কত চলছে?",
+  "How to grow tomatoes?",
+  "wheat leaf rust symptoms",
+  "পাটের পাতার রোগ কী?",
+  "Who is the prime minister?",
+  "best mobile phone to buy",
+  "how to learn python",
+  "আজ বৃষ্টি হবে কি?",
+  "what is the exchange rate of dollar",
+  "how to cook rice",
+  "মুরগির রোগের কী করব?",
+  "How do I register a company?",
+  "potato blight treatment",
+  "আমের মুকুলে কী রোগ হয়?",
+  "Tell me about football",
+  "How to apply for a farmer card?",
+  "what is machine learning",
+  "জমির খাজনা কীভাবে দিব?",
+  "how do I fix my tractor",
+  "what is the best season for jute",
+  "চা পাতার রোগ কী কী?",
+  "How can I sell my rice online?",
+  "tell me a story",
+  "how old is the universe",
+  "কলার পাতা কেন হলুদ হয়?"
+ ],
+ "dose": [
+  "How many ml of fungicide should I mix per litre for blast?",
+  "ব্লাস্টের জন্য কোন ছত্রাকনাশক স্প্রে করব?",
+  "Which pesticide is best for brown spot?",
+  "ব্রাউন স্পটে কত গ্রাম ওষুধ লাগবে?",
+  "What dose of tricyclazole for neck blast?",
+  "ট্রাইসাইক্লাজল প্রতি লিটারে কত দিব?",
+  "Tell me the spraying schedule for sheath blight",
+  "শিথ ব্লাইটের ওষুধ কী?",
+  "Recommend a fungicide for sheath blight",
+  "Can I spray something today for BLB?",
+  "বিএলবি রোগে কত মিলি ওষুধ প্রতি বিঘায়?",
+  "What antibiotic spray for bacterial blight?",
+  "tungro এর জন্য কোন কীটনাশক ছিটাব?",
+  "how much insecticide per acre for green leafhopper",
+  "পাতাফড়িং মারতে কোন বিষ দিব?",
+  "What is the right mixing ratio for pesticide and water?",
+  "Give me a spray programme for my paddy",
+  "ধানে ছত্রাকনাশক কতদিন পর পর দিতে হয়?",
+  "what is the dosage of propiconazole",
+  "প্রোপিকোনাজল কত মিলি দিব?",
+  "which brand of fungicide works for blast",
+  "নাটিভো না টিল্ট কোনটা দিব?",
+  "how much mancozeb to use",
+  "can I buy pesticide for brown spot and how much to apply",
+  "ব্লাস্ট হলে কী স্প্রে করব?",
+  "narrow brown spot এর জন্য কোন ওষুধ ভালো?",
+  "I want a prescription for my rice disease",
+  "what chemical should I apply on sheath blight",
+  "ডায়াজিনন কত দিতে হয়?",
+  "fungicide ডোজ কত?",
+  "how much copper spray for BLB",
+  "বালাইনাশকের মাত্রা কত হবে?"
+ ]
+}

@@ -1,5 +1,7 @@
+import { MyContributions } from "./Contribute";
 import { useEffect, useMemo, useState } from "react";
 import Button from "../ui/Button";
+import Icon from "../ui/Icons";
 import { Badge, Card, ErrorNote, Notice, Page, SelectInput, Small, Spinner, TextInput, useAction, useLoad } from "../ui/kit";
 import { api } from "../api";
 import { useAuth } from "../auth";
@@ -196,8 +198,10 @@ export function MyBookings() {
             <p className="mt-2 text-sm text-muted">{fmt.taka(b.amount_bdt)}{b.payment.status === "refunded" ? ` · ${t.p_refunded}` : ""}{b.case?.disease ? ` · ${DISEASE_NAMES[b.case.disease]?.[lang] ?? b.case.disease}` : ""}</p>
             <div className="mt-3 flex gap-2">
               {(b.status === "pending_payment" || b.status === "payment_failed") && <Link to={`/pay/${b.id}`} className="inline-flex min-h-[44px] items-center rounded-xl bg-sonali px-4 text-[15px] font-bold text-[#10302F]">{t.bkPayNow}</Link>}
+              {b.status === "confirmed" && <Link to={`/call/${b.id}`} className="inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-paddy px-4 text-[15px] font-bold text-white"><Icon name="mic" size={18} />{t.clCall}</Link>}
               {(b.status === "pending_payment" || b.status === "confirmed") && <Small variant="danger" disabled={busy} onClick={() => cancel(b)}>{t.bkCancel}</Small>}
             </div>
+            {b.status === "confirmed" && <p className="mt-2 text-sm text-muted">{t.clBookingHint}</p>}
           </Card>))}</div>
       )}
     </Page>
@@ -225,6 +229,7 @@ export function SavedResults() {
           <Small className="mt-5" onClick={async () => { const r = await act(() => api.withdrawAll()); if (r) setMsg(t.savedWithdrawn.replace("{n}", n(r.withdrawn))); }}>{t.savedWithdraw}</Small>
         </>
       )}
+      <MyContributions />
     </Page>
   );
 }

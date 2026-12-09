@@ -11,6 +11,8 @@ import { OfficerApply, OfficerPortal } from "./screens/Officer";
 import Area from "./screens/Area";
 import Admin from "./screens/Admin";
 import Legal from "./screens/Legal";
+import About from "./screens/About";
+import Call from "./screens/Call";
 import Button from "./ui/Button";
 import Icon from "./ui/Icons";
 import Logo from "./ui/Logo";
@@ -18,8 +20,9 @@ import { Notice, Page, Spinner } from "./ui/kit";
 import { ApiError, predict } from "./api";
 import { useAuth } from "./auth";
 import { useConfig } from "./config";
-import { addHistory, clearHistory, loadHistory } from "./history";
+import { addHistory, clearHistory, insights, loadHistory, plotsOf, tagHistory } from "./history";
 import { prepareImage } from "./image";
+import { checkOnDevice, getMode, installedManifest } from "./offline/pack";
 import { DISEASE_NAMES, useLang } from "./i18n";
 import { Link, navigate, useRoute } from "./router";
 import { NEEDS } from "./roles";
@@ -72,7 +75,7 @@ function MenuSheet({ open, onClose, role, user, onLogout }) {
           {menuItems(role, t).map(([to, label]) => <Link key={to} to={to} onClick={onClose} className="flex min-h-[48px] items-center rounded-xl px-3 text-[17px] font-bold hover:bg-surface">{label}</Link>)}
           {user && <button onClick={() => { onClose(); onLogout(); }} className="flex min-h-[48px] items-center rounded-xl px-3 text-left text-[17px] font-bold text-chilli hover:bg-surface">{t.navLogout}</button>}
         </nav>
-        <div className="mt-auto flex gap-4 pt-6 text-sm"><Link to="/privacy" onClick={onClose} className="font-semibold text-paddy underline">{t.navPrivacy}</Link><Link to="/terms" onClick={onClose} className="font-semibold text-paddy underline">{t.navTerms}</Link></div>
+        <div className="mt-auto flex flex-wrap gap-x-4 gap-y-2 pt-6 text-sm"><Link to="/privacy" onClick={onClose} className="font-semibold text-paddy underline">{t.navPrivacy}</Link><Link to="/terms" onClick={onClose} className="font-semibold text-paddy underline">{t.navTerms}</Link><Link to="/about" onClick={onClose} className="font-semibold text-paddy underline">{t.navAbout}</Link></div>
       </div>
     </div>
   );
@@ -101,12 +104,14 @@ export default function App() {
   const [previewUrl, setPreviewUrl] = useState(null);
   const [phase, setPhase] = useState("idle"); // idle | scanning | result | error
   const [result, setResult] = useState(null);
+  const [sent, setSent] = useState(null);            // the resized photo that was sent for checking (kept only to offer "give to research")
   const [errKind, setErrKind] = useState(null);
   const [history, setHistory] = useState(loadHistory);
+  const [lastT, setLastT] = useState(null);          // timestamp of the check now on screen, so the diary can name its plot
 
   const reset = useCallback(() => {
     setFile(null); setPreviewUrl((u) => { if (u) URL.revokeObjectURL(u); return null; });
-    setPhase("idle"); setResult(null); setErrKind(null);
+    setPhase("idle"); setResult(null); setSent(null); setErrKind(null); setLastT(null);
   }, []);
   const go = (s) => {
     if (s === "capture" && (screen !== "capture" || route.path !== "/")) reset();
@@ -116,15 +121,30 @@ export default function App() {
   };
   useEffect(() => { window.scrollTo?.(0, 0); }, [route.path]);
 
+  // Online: the server (with heat-map). No internet, or "always on the phone" chosen: the model kept on the phone, if it is there.
+  const runCheck = async (prepared) => {
+    const onDevice = async (why) => {
+      try { return { ...(await checkOnDevice(prepared)), device_reason: why }; } catch { throw new ApiError("device"); }
+    };
+    const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+    if ((offline || getMode() === "device") && (await installedManifest())) return onDevice(offline ? "offline" : "chosen");
+    try {
+      return await predict(prepared);
+    } catch (e) {
+      if (e instanceof ApiError && e.kind === "network" && (await installedManifest())) return onDevice("offline");
+      throw e;
+    }
+  };
   const onFile = (f) => { setFile(f); setPreviewUrl(URL.createObjectURL(f)); };
   const check = async () => {
     setPhase("scanning");
     try {
       const prepared = await prepareImage(file);
-      const r = await predict(prepared);
-      setResult(r); setPhase("result");
+      const r = await runCheck(prepared);
+      setSent(prepared); setResult(r); setPhase("result");
       const nm = r.label ? DISEASE_NAMES[r.label] : null;
-      setHistory(addHistory({ status: r.status, label: r.label, nameBn: nm?.bn, nameEn: nm?.en, conf: r.confidence }));
+      const list = addHistory({ status: r.status, label: r.label, nameBn: nm?.bn, nameEn: nm?.en, conf: r.confidence });
+      setHistory(list); setLastT(list[0].t);
     } catch (e) {
       setErrKind(e instanceof ApiError ? e.kind : "server"); setPhase("error");
     }
@@ -136,7 +156,8 @@ export default function App() {
     if (screen === "home") body = <Home go={go} />;
     else if (screen === "history") body = <History items={history} go={go} onClear={() => { clearHistory(); setHistory([]); }} />;
     else if (phase === "scanning") body = <Scanning previewUrl={previewUrl} />;
-    else if (phase === "result") body = <Result result={result} previewUrl={previewUrl} onAgain={reset} />;
+    else if (phase === "result") body = <Result result={result} previewUrl={previewUrl} photo={sent} onAgain={reset}
+      diary={lastT ? { plots: plotsOf(history), current: history.find((e) => e.t === lastT)?.plot || "", onTag: (name) => setHistory(tagHistory(lastT, name)), open: () => go("history") } : null} />;
     else if (phase === "error") body = <ErrorView kind={errKind} onRetry={() => setPhase("idle")} />;
     else body = <Capture previewUrl={previewUrl} onFile={onFile} onCheck={check} onReset={reset} />;
   } else if (p === "/login") body = <Login next={route.query.next} />;
@@ -149,6 +170,7 @@ export default function App() {
   else if (p.startsWith("/experts/")) body = <OfficerSlots id={p.split("/")[2]} disease={route.query.disease} />;
   else if (p.startsWith("/pay/")) body = <Pay id={p.split("/")[2]} />;
   else if (p === "/bookings") body = <MyBookings />;
+  else if (p.startsWith("/call/")) body = <Call id={p.split("/")[2]} />;
   else if (p === "/saved") body = <SavedResults />;
   else if (p === "/officer-apply") body = <OfficerApply />;
   else if (p === "/officer") body = <OfficerPortal />;
@@ -156,11 +178,14 @@ export default function App() {
   else if (p === "/admin") body = <Admin />;
   else if (p === "/privacy") body = <Legal kind="privacy" />;
   else if (p === "/terms") body = <Legal kind="terms" />;
+  else if (p === "/about") body = <About />;
   else body = <Page title={t.notFoundTitle}><Button onClick={() => navigate("/")}>{t.goHome}</Button></Page>;
   if (p.startsWith("/pay/")) body = <Guard path="/bookings" route={route}>{body}</Guard>;
+  else if (p.startsWith("/call/")) body = <Guard path="/call" route={route}>{body}</Guard>;
   else body = <Guard path={p} route={route}>{body}</Guard>;
 
   const onHome = p === "/" || p === "";
+  const due = insights(history).some((i) => i.type === "recheck" || i.type === "recheckUnsure");   // a dot on "History" when a plot is worth another check
   const nav = [["home", "home", t.navHome], ["history", "history", t.navHistory]];
   const topLinks = [["home", t.navHome, () => go("home"), onHome && screen === "home"], ["capture", t.navCheck, () => go("capture"), onHome && screen === "capture"],
     ["assistant", t.navAssistant, () => navigate("/assistant"), p === "/assistant"], ["experts", t.navExperts, () => navigate("/experts"), p.startsWith("/experts")],
@@ -176,7 +201,9 @@ export default function App() {
           <nav aria-label={t.topNavLabel} className="hidden items-center gap-1 lg:flex">
             {topLinks.map(([id, label, fn, active]) => (
               <button key={id} onClick={fn} aria-current={active ? "page" : undefined}
-                className={`min-h-[44px] rounded-xl px-4 text-[15px] font-bold ${active ? "bg-sonali/25 text-ink" : "text-muted hover:text-ink"}`}>{label}</button>
+                className={`min-h-[44px] rounded-xl px-4 text-[15px] font-bold ${active ? "bg-sonali/25 text-ink" : "text-muted hover:text-ink"}`}>
+                {label}{id === "history" && due && <><span aria-hidden="true" className="ml-1.5 inline-block h-2 w-2 rounded-full bg-chilli align-middle" /><span className="sr-only">{t.dyDue}</span></>}
+              </button>
             ))}
           </nav>
           <div className="flex items-center gap-2">
@@ -193,7 +220,7 @@ export default function App() {
       <main>{body}</main>
       <footer className="px-5 pb-28 pt-2 text-center text-xs text-muted lg:pb-10">
         <p>{t.footerNote}</p>
-        <p className="mt-1"><Link to="/privacy" className="font-semibold underline">{t.navPrivacy}</Link> · <Link to="/terms" className="font-semibold underline">{t.navTerms}</Link></p>
+        <p className="mt-1"><Link to="/privacy" className="font-semibold underline">{t.navPrivacy}</Link> · <Link to="/terms" className="font-semibold underline">{t.navTerms}</Link> · <Link to="/about" className="font-semibold underline">{t.navAbout}</Link></p>
       </footer>
       <MenuSheet open={menu} onClose={() => setMenu(false)} role={role} user={user} onLogout={() => { logout(); navigate("/"); }} />
       <nav aria-label={t.mainNavLabel} className="lg:hidden fixed inset-x-0 bottom-0 z-30 border-t border-line bg-surface/95 backdrop-blur">
@@ -203,18 +230,19 @@ export default function App() {
             className="mx-auto -mt-7 grid h-16 w-16 place-items-center rounded-full border-4 border-bg bg-sonali text-[#10302F] shadow-[0_6px_0_0_rgb(var(--ink)/.85)] active:translate-y-[3px] active:shadow-[0_3px_0_0_rgb(var(--ink)/.85)]">
             <Icon name="camera" size={28} />
           </button>
-          {[nav[1]].map(([id, icon, label]) => <NavBtn key={id} active={onHome && screen === id} icon={icon} label={label} onClick={() => go(id)} />)}
+          {[nav[1]].map(([id, icon, label]) => <NavBtn key={id} active={onHome && screen === id} icon={icon} label={label} dot={id === "history" && due ? t.dyDue : ""} onClick={() => go(id)} />)}
         </div>
       </nav>
     </div>
   );
 }
 
-function NavBtn({ active, icon, label, onClick }) {
+function NavBtn({ active, icon, label, dot, onClick }) {
   return (
     <button onClick={onClick} aria-current={active ? "page" : undefined}
-      className={`flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-xl text-xs font-bold ${active ? "text-paddy" : "text-muted"}`}>
+      className={`relative flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-xl text-xs font-bold ${active ? "text-paddy" : "text-muted"}`}>
       <Icon name={icon} size={24} />{label}
+      {dot ? <><span aria-hidden="true" className="absolute right-[28%] top-1.5 h-2.5 w-2.5 rounded-full bg-chilli" /><span className="sr-only">{dot}</span></> : null}
     </button>
   );
 }

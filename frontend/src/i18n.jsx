@@ -4,6 +4,9 @@ import * as authS from "./strings/auth";
 import * as asstS from "./strings/assistant";
 import * as shopS from "./strings/shop";
 import * as opsS from "./strings/ops";
+import * as researchS from "./strings/research";
+import * as callS from "./strings/call";
+import * as offlineS from "./strings/offline";
 
 const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
 export const num = (n, lang) => (lang === "bn" ? String(n).replace(/\d/g, (d) => BN_DIGITS[d]) : String(n));
@@ -123,9 +126,9 @@ en.notLeafTitle = "This does not look like a rice leaf";
 en.notLeafBody = "Take a close photo of one rice leaf in daylight, with the leaf in the middle of the frame.";
 en.status_not_rice_leaf = "Not a rice leaf";
 
-Object.assign(bn, core.bn, authS.bn, shopS.bn, opsS.bn, asstS.bn);   // later files win (assistant.js refreshes noAdvice / expertSoon)
-Object.assign(en, core.en, authS.en, shopS.en, opsS.en, asstS.en);
-const DICT = { bn, en };
+Object.assign(bn, core.bn, authS.bn, shopS.bn, opsS.bn, asstS.bn, researchS.bn, callS.bn, offlineS.bn);   // later files win (assistant.js refreshes noAdvice / expertSoon)
+Object.assign(en, core.en, authS.en, shopS.en, opsS.en, asstS.en, researchS.en, callS.en, offlineS.en);
+export const DICT = { bn, en };
 const Ctx = createContext(null);
 const safeGet = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
 const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } };

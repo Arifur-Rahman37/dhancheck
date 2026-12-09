@@ -1,10 +1,12 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Button from "../ui/Button";
+import Icon from "../ui/Icons";
 import { Badge, Card, ErrorNote, Notice, Page, Small, Spinner, TextInput, useAction, useLoad } from "../ui/kit";
 import { api } from "../api";
 import { DISEASES } from "../config";
 import { dhakaToIso, useFmt } from "../format";
 import { DISEASE_NAMES, useLang } from "../i18n";
+import { Link } from "../router";
 import { UpazilaSelect } from "./Auth";
 
 const Checks = ({ legend, options, value, onChange, label }) => (
@@ -81,6 +83,61 @@ function SlotsPanel() {
   );
 }
 
+/** Blind review of photos farmers gave to research: the officer picks a label without seeing what the model said. */
+function ReviewPanel() {
+  const { t, lang, n } = useLang();
+  const q = useLoad(() => api.reviewQueue(), []);
+  const item = q.data?.items?.[0];
+  const [src, setSrc] = useState(null);
+  const [label, setLabel] = useState("");
+  const [conf, setConf] = useState("probably");
+  const [note, setNote] = useState("");
+  const [saved, setSaved] = useState(false);
+  const { busy, error, run } = useAction();
+  useEffect(() => {
+    let live = true, url = null;
+    setSrc(null); setLabel(""); setNote(""); setConf("probably");
+    if (item) api.reviewPhoto(item.id).then((b) => { if (live && typeof URL.createObjectURL === "function") { url = URL.createObjectURL(b); setSrc(url); } }, () => {});
+    return () => { live = false; if (url && typeof URL.revokeObjectURL === "function") URL.revokeObjectURL(url); };
+  }, [item?.id]);
+  const name = (k) => DISEASE_NAMES[k]?.[lang] ?? t[`revLabel_${k}`] ?? k;
+  const send = async (e) => {
+    e.preventDefault();
+    const r = await run(() => api.review(item.id, { label, confidence: conf, note }));
+    if (r) { setSaved(true); q.reload(); }
+  };
+  return (
+    <Card className="mt-6" as="section" aria-label={t.revTitle}>
+      <h2 className="text-lg font-bold">{t.revTitle}</h2>
+      <p className="mt-1 text-sm text-muted">{t.revIntro}</p>
+      {q.loading ? <Spinner /> : q.error ? <ErrorNote error={q.error} /> : (
+        <>
+          <p className="mt-3 text-sm"><b>{t.revWaiting}:</b> {n(q.data.waiting)} · <b>{t.revMine}:</b> {n(q.data.labelled_by_me)}</p>
+          {saved && <Notice tone="green" className="mt-3">{t.revSaved}</Notice>}
+          {!item ? <p className="mt-3 text-muted">{t.revNone}</p> : (
+            <form onSubmit={send} className="mt-4">
+              {src && <img src={src} alt={t.revPhotoAlt} className="mb-4 max-h-96 w-full rounded-xl border border-line object-contain" />}
+              <ErrorNote error={error} />
+              <fieldset className="mb-4"><legend className="mb-1.5 text-[15px] font-bold">{t.revPick}</legend>
+                <div className="flex flex-wrap gap-2">{q.data.labels.map((k) => (
+                  <label key={k} className={`inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border-2 px-3 text-[15px] ${label === k ? "border-paddy bg-paddy/10 font-bold" : "border-line"}`}>
+                    <input type="radio" name="rv-label" className="h-4 w-4 accent-[rgb(var(--paddy))]" checked={label === k} onChange={() => { setLabel(k); setSaved(false); }} />{name(k)}
+                  </label>))}</div></fieldset>
+              <fieldset className="mb-4"><legend className="mb-1.5 text-[15px] font-bold">{t.revSure}</legend>
+                <div className="flex flex-wrap gap-2">{["sure", "probably", "unsure"].map((k) => (
+                  <label key={k} className={`inline-flex min-h-[44px] cursor-pointer items-center gap-2 rounded-xl border-2 px-3 text-[15px] ${conf === k ? "border-paddy bg-paddy/10 font-bold" : "border-line"}`}>
+                    <input type="radio" name="rv-conf" className="h-4 w-4 accent-[rgb(var(--paddy))]" checked={conf === k} onChange={() => setConf(k)} />{t[`revConf_${k}`]}
+                  </label>))}</div></fieldset>
+              <TextInput id="rv-note" label={t.revNote} value={note} onChange={(e) => setNote(e.target.value)} maxLength={300} />
+              <Button type="submit" className="w-full" disabled={busy || !label}>{t.revSend}</Button>
+            </form>
+          )}
+        </>
+      )}
+    </Card>
+  );
+}
+
 export function OfficerPortal() {
   const { t, lang, n } = useLang();
   const fmt = useFmt(lang);
@@ -99,12 +156,14 @@ export function OfficerPortal() {
         {earn.data && <Card><h2 className="mb-3 text-lg font-bold">{t.offEarn}</h2>
           <dl className="grid grid-cols-2 gap-3 sm:grid-cols-5">{[[t.earnSessions, n(earn.data.paid_sessions)], [t.earnUp, n(earn.data.upcoming_sessions)], [t.earnGross, fmt.taka(earn.data.gross_bdt)], [t.earnComm, fmt.taka(earn.data.commission_bdt)], [t.earnNet, fmt.taka(earn.data.net_bdt)]].map(([k, v]) => <div key={k}><dt className="text-sm text-muted">{k}</dt><dd className="text-xl font-extrabold">{v}</dd></div>)}</dl></Card>}
         <SlotsPanel />
+        <ReviewPanel />
         <Card className="mt-6"><h2 className="text-lg font-bold">{t.offSessions}</h2><p className="mb-3 text-sm text-muted">{t.offHiddenNote}</p>
           {sessions.loading ? <Spinner /> : !sessions.data?.length ? <p className="text-muted">{t.offNoSessions}</p> : (
             <ul className="space-y-2">{sessions.data.map((s) => (
               <li key={s.booking_id} className="rounded-xl border border-line px-3 py-2 text-[15px]">
                 <p className="font-bold">{fmt.dateTime(s.slot.starts_at)} · {s.farmer.display}{s.farmer.identity_shared && s.farmer.email ? ` · ${s.farmer.email}` : ""}</p>
                 <p className="text-muted">{t.offCase}: {[s.case.disease && (DISEASE_NAMES[s.case.disease]?.[lang] ?? s.case.disease), s.case.note].filter(Boolean).join(" · ") || "—"}</p>
+                <Link to={`/call/${s.booking_id}`} className="mt-2 inline-flex min-h-[44px] items-center gap-2 rounded-xl bg-paddy px-4 text-[15px] font-bold text-white"><Icon name="mic" size={18} />{t.clCall}</Link>
               </li>))}</ul>)}
         </Card></>)}
     </Page>

@@ -3,6 +3,7 @@ import LeafArt from "../ui/LeafArt";
 import Terraces from "../ui/Terraces";
 import Icon from "../ui/Icons";
 import LinkButton from "../ui/LinkButton";
+import OfflineCard from "./Offline";
 import { useLang } from "../i18n";
 
 export default function Home({ go }) {
@@ -29,6 +30,7 @@ export default function Home({ go }) {
             </li>
           ))}
         </ul>
+        <div className="lg:col-start-1 lg:row-start-3"><OfflineCard /></div>
       </div>
       <Terraces />
     </section>

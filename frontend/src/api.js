@@ -46,6 +46,20 @@ export async function request(path, { method = "GET", body, form, auth = true, s
   return res.json();
 }
 
+/** Fetch a protected file (photo, zip) with the sign-in token. Returns the Blob. */
+export async function requestBlob(path) {
+  const token = getToken();
+  let res;
+  try { res = await fetch(`${BASE}/api${path}`, { headers: token ? { Authorization: `Bearer ${token}` } : {} }); } catch { throw new ApiError("network"); }
+  if (!res.ok) {
+    let data = null;
+    try { data = await res.json(); } catch { /* no body */ }
+    const d = data?.detail;
+    throw new ApiError(typeof d === "string" ? d : STATUS_KIND[res.status] || "server", res.status);
+  }
+  return res.blob();
+}
+
 const post = (path, body, o) => request(path, { method: "POST", body, ...o });
 const qs = (o) => {
   const p = new URLSearchParams();
@@ -70,6 +84,16 @@ export const api = {
   setShare: (id, share_to_area) => request(`/results/${id}`, { method: "PATCH", body: { share_to_area } }),
   deleteResult: (id) => request(`/results/${id}`, { method: "DELETE" }),
   withdrawAll: () => post("/results/withdraw-all"),
+  // contributed photos (research, opt-in)
+  contribute: (file) => { const fd = new FormData(); fd.append("file", file, file.name || "leaf.jpg"); fd.append("consent", "true"); return request("/contributions", { method: "POST", form: fd }); },
+  myContributions: () => request("/contributions"),
+  withdrawContribution: (id) => request(`/contributions/${id}`, { method: "DELETE" }),
+  withdrawContributions: () => request("/contributions", { method: "DELETE" }),
+  reviewQueue: () => request("/officer/review-queue"),
+  reviewPhoto: (id) => requestBlob(`/officer/review/${id}/photo`),
+  review: (id, b) => post(`/officer/review/${id}`, b),
+  contribSummary: () => request("/admin/contributions/summary"),
+  contribExport: () => requestBlob("/admin/contributions/export"),
   // knowledge
   advice: (disease, lang) => request(`/advice/${disease}${qs({ lang })}`, { auth: false }),
   ask: (b) => post("/assistant/ask", b, { auth: false }),

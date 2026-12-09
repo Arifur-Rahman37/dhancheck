@@ -44,6 +44,49 @@ function Summary() {
   return <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">{[[t.sumFarmers, d.farmers], [t.sumOfficers, d.officers_approved], [t.sumPending, d.officers_pending], [t.sumUpazila, d.upazila_offices], [t.sumSaved, d.saved_results], [t.sumShared, d.shared_reports], [t.sumBookings, d.bookings]].map(([k, v]) => <Card key={k}><dt className="text-sm text-muted">{k}</dt><dd className="text-2xl font-extrabold">{n(v)}</dd></Card>)}</dl>;
 }
 
+const pct = (x, n) => (x == null ? "—" : `${n(Math.round(x * 100))}%`);
+const range = (ci, n) => (ci ? `${pct(ci[0], n)}–${pct(ci[1], n)}` : "—");
+
+/** Our own expert-labelled field photos: how many, how well the officers agree, how the live model does against them, and the export. */
+function FieldData() {
+  const { t, n } = useLang();
+  const s = useLoad(() => api.contribSummary(), []);
+  const { busy, error, run } = useAction();
+  if (s.loading) return <Spinner />;
+  if (s.error) return <ErrorNote error={s.error} />;
+  const d = s.data, m = d.model_vs_experts, st = d.by_status, a = d.agreement;
+  const download = async () => {
+    const blob = await run(() => api.contribExport());
+    if (!blob) return;
+    const url = URL.createObjectURL(blob), el = document.createElement("a");
+    el.href = url; el.download = "dhancheck_contributions.zip"; document.body.appendChild(el); el.click(); el.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  const cells = [[t.fdTotal, d.total], [t.fdPending, st.pending || 0], [t.fdFinal, st.final || 0], [t.fdDisputed, st.disputed || 0], [t.fdRejected, st.rejected || 0], [t.fdOfficers, d.officers_labelling]];
+  return (<>
+    <h2 className="text-lg font-bold">{t.fdTitle}</h2>
+    <Notice className="mt-3">{t.fdNote}</Notice>
+    <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">{cells.map(([k, v]) => <Card key={k}><dt className="text-sm text-muted">{k}</dt><dd className="text-2xl font-extrabold">{n(v)}</dd></Card>)}</dl>
+    <Card className="mt-4"><h3 className="font-bold">{t.fdAgree}</h3>
+      <p className="mt-1 text-[15px]">{a.percent == null ? "—" : `${n(a.percent)}%`} · {t.fdAgreeOf.replace("{a}", n(a.agree)).replace("{b}", n(a.double_labelled))}{a.kappa_first_two_labels != null ? ` · ${t.fdKappa}: ${n(a.kappa_first_two_labels)}` : ""}</p></Card>
+    <Card className="mt-4"><h3 className="font-bold">{t.fdModel}</h3>
+      {m.n === 0 ? <p className="mt-1 text-muted">—</p> : (
+        <dl className="mt-2 grid grid-cols-[1fr_auto] gap-x-4 gap-y-1.5 text-[15px]">
+          <dt>{t.fdFinal}</dt><dd className="font-bold">{n(m.n)}</dd>
+          <dt>{t.fdAnswered}</dt><dd className="font-bold">{n(m.answered)} ({pct(m.n ? m.answered / m.n : null, n)}, {range(m.answered_ci, n)})</dd>
+          <dt>{t.fdRight}</dt><dd className="font-bold">{n(m.right_when_answered)} / {n(m.answered)} ({range(m.right_when_answered_ci, n)})</dd>
+          <dt>{t.fdWrong}</dt><dd className="font-bold">{n(m.confident_wrong)}</dd>
+          <dt>{t.fdUnsure}</dt><dd className="font-bold">{n(m.not_sure)}</dd>
+          <dt>{t.fdGuard}</dt><dd className="font-bold">{n(m.guard_flagged_not_leaf)} ({t.fdGuardOk}: {n(m.guard_agreed_by_experts)})</dd>
+        </dl>)}
+      {m.n < 100 && <p className="mt-3 text-sm text-muted">{t.fdTooFew}</p>}
+    </Card>
+    <ErrorNote error={error} />
+    <div className="mt-4"><Small variant="primary" disabled={busy || !(st.final > 0)} onClick={download}>{t.fdExport}</Small>
+      <p className="mt-2 text-sm text-muted">{st.final > 0 ? t.fdExportNote : t.fdExportNone}</p></div>
+  </>);
+}
+
 function UpazilaUser() {
   const { t } = useLang();
   const [f, setF] = useState({ name: "", email: "", password: "", upazila: "" });
@@ -88,7 +131,7 @@ function Model() {
 export default function Admin() {
   const { t } = useLang();
   const [tab, setTab] = useState("apps");
-  const tabs = [["apps", t.tabApps, Applications], ["revenue", t.tabRevenue, Revenue], ["summary", t.tabSummary, Summary], ["upazila", t.tabUpazila, UpazilaUser], ["model", t.tabModel, Model]];
+  const tabs = [["apps", t.tabApps, Applications], ["revenue", t.tabRevenue, Revenue], ["summary", t.tabSummary, Summary], ["upazila", t.tabUpazila, UpazilaUser], ["model", t.tabModel, Model], ["field", t.tabField, FieldData]];
   const Body = tabs.find((x) => x[0] === tab)[2];
   return (
     <Page title={t.admTitle} wide>

@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import Button from "../ui/Button";
 import { Badge, Card, Notice, Small, useAction } from "../ui/kit";
+import SpeakButton from "../ui/SpeakButton";
+import { adviceSpeech } from "../voice";
 import { SourceList } from "./Assistant";
 import { api } from "../api";
 import { useAuth } from "../auth";
@@ -26,6 +28,7 @@ export function AdviceCard({ disease }) {
         <h2 className="text-xl font-bold">{t.adviceTitle}</h2>
         {a.review_status !== "reviewed" && <Badge tone="amber">{t.adviceDraft}</Badge>}
       </div>
+      <div className="mt-2"><SpeakButton text={adviceSpeech(a, t)} /></div>
       {a.summary && <p className="mt-3 text-[16px] leading-relaxed">{a.summary}</p>}
       {a.actions?.length > 0 && <><h3 className="mt-4 font-bold">{t.adviceActions}</h3><ul className="mt-1.5 list-disc space-y-1.5 pl-5 text-[15.5px] leading-snug">{a.actions.map((x, i) => <li key={i}>{x.text}</li>)}</ul></>}
       {a.watch_for?.length > 0 && <><h3 className="mt-4 font-bold">{t.adviceWatch}</h3><ul className="mt-1.5 list-disc space-y-1.5 pl-5 text-[15.5px] leading-snug">{a.watch_for.map((x, i) => <li key={i}>{x.text}</li>)}</ul></>}

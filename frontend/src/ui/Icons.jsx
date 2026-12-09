@@ -14,6 +14,10 @@ const P = {
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
   chat: <><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-4.5 3.5V16H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" /><path d="M8.5 9.5h7M8.5 12.5h4.5" /></>,
   users: <><circle cx="9" cy="8.5" r="3" /><path d="M3.5 19c.6-3.3 2.8-4.7 5.5-4.7s4.9 1.4 5.5 4.7" /><circle cx="17" cy="9.5" r="2.4" /><path d="M16.5 14.4c2.3.1 3.7 1.4 4.2 4.1" /></>,
+  mic: <><rect x="9" y="3.5" width="6" height="11" rx="3" /><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5M8.5 20.5h7" /></>,
+  speaker: <><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" /><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" /></>,
+  download: <><path d="M12 4v10.5M7.5 10.5 12 15l4.5-4.5" /><path d="M5 19.5h14" /></>,
+  stop: <rect x="6.5" y="6.5" width="11" height="11" rx="2" />,
   user: <><circle cx="12" cy="8.5" r="3.5" /><path d="M5 20c.8-4 3.5-5.5 7-5.5s6.2 1.5 7 5.5" /></>,
 };
 export default function Icon({ name, size = 22, className = "", strokeWidth = 1.9 }) {
